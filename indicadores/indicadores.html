@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Indicadores Econômicos</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="indicadores.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="cabecalho">
+        <a href="#inicio" class="logo-link">
+          <img
+            src="../assets/images/logo-econex.svg"
+            alt="Econex"
+            class="logo"
+          />
+        </a>
+
+        <nav class="menu-principal" id="menu-principal">
+          <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#planos">Planos</a></li>
+          </ul>
+        </nav>
+
+        <div class="acoes">
+          <a href="#" class="acessar">Acessar</a>
+          <a href="#" class="botao-cadastrar">Cadastrar</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="apresentacao">
+          <div class="texto-apresentacao">
+            <h1 class="titulo-indicadores">Indicadores Econômicos</h1>
+            <p>
+              Os indicadores econômicos funcionam como exames de rotina da
+              economia de um país. Abaixo, explicamos os
+              <span class="destaque">5 principais indicadores do Brasil</span>,
+              principalmente como afetam a
+              <span class="destaque">sua vida</span>.
+            </p>
+          </div>
+          <img
+            src="assets/img/Ícone de Crescimento Financeiro em 3D.png"
+            alt="Gráfico de barras crescente com uma moeda de dólar"
+          />
+        </section>
+        <section class="nav">
+          <nav class="filtros" aria-label="Escolher indicador">
+            <a href="#indicadores" class="filtro filtro-ativo"
+              >Os 5 principais</a
+            >
+            <a href="#inflacao" class="filtro">Inflação</a>
+            <a href="#selic" class="filtro">Selic</a>
+            <a href="#pib" class="filtro">PIB</a>
+            <a href="#dolar" class="filtro">Dólar</a>
+            <a href="#desemprego" class="filtro">Desemprego</a>
+          </nav>
+        </section>
+        <section class="indicadores">
+          <section
+            class="indicadores"
+            id="indicadores"
+            aria-label="Os 5 principais indicadores"
+          >
+            <article class="item-indicador revelar" id="inflacao">
+              <img
+                class="item-imagem"
+                src="../indicadores/assets/img/01_inflacao_carrinho 1.png"
+                alt="Carrinho de compras com etiqueta de porcentagem"
+              />
+
+              <div class="item-texto">
+                <span class="item-numero">01</span>
+                <h2>Inflação e IPCA</h2>
+                <p class="item-pergunta">Por que tudo fica mais caro?</p>
+                <p>
+                  A inflação é o aumento geral dos preços de produtos e
+                  serviços. O IPCA é o principal indicador para medir essa alta
+                  no Brasil.
+                </p>
+              </div>
+
+              <div class="item-info">
+                <img
+                  src="../indicadores/assets/icons/Interrogação.svg"
+                  alt=""
+                />
+                <h3>O que é?</h3>
+                <p>É o aumento contínuo dos preços.</p>
+              </div>
+
+              <div class="item-info">
+                <img src="../indicadores/assets/icons/Engrenagem.svg" alt="" />
+                <h3>Como funciona?</h3>
+                <p>
+                  Com a alta da inflação, os preços de produtos e serviços
+                  sobem.
+                </p>
+              </div>
+
+              <div class="item-info">
+                <img src="../indicadores/assets/icons/Luz.svg" alt="" />
+                <h3>Para que serve?</h3>
+                <p>Ajudá-lo a fazer escolhas melhores sobre seus gastos.</p>
+              </div>
+
+              <aside class="item-destaque">
+                <h3>Na prática</h3>
+                <p>
+                  O poder de compra cai, mas o IPCA ajuda a medir esse impacto.
+                </p>
+                <a href="#" class="botao-ver-mais">Ver mais →</a>
+              </aside>
+            </article>
+
+            <article class="item-indicador revelar" id="selic">
+              <img
+                class="item-imagem"
+                src="../indicadores/assets/img/02_selic_moedas 1.png"
+                alt="Pilha de moedas ao lado de um símbolo de porcentagem"
+              />
+
+              <div class="item-texto">
+                <span class="item-numero">02</span>
+                <h2>Taxa Selic e Juros</h2>
+                <p class="item-pergunta">
+                  Como a taxa básica de juros impacta a economia?
+                </p>
+                <p>
+                  A Selic é a taxa básica de juros do Brasil e influencia o
+                  custo do crédito, assim como o controle da inflação.
+                </p>
+              </div>
+
+              <div class="item-info">
+                <img
+                  src="../indicadores/assets/icons/Interrogação.svg"
+                  alt=""
+                />
+                <h3>O que é?</h3>
+                <p>É a taxa básica de juros da economia.</p>
+              </div>
+
+              <div class="item-info">
+                <img src="../indicadores/assets/icons/Engrenagem.svg" alt="" />
+                <h3>Como funciona?</h3>
+                <p>O Copom define a Selic para controlar a inflação.</p>
+              </div>
+
+              <div class="item-info">
+                <img src="../indicadores/assets/icons/Luz.svg" alt="" />
+                <h3>Para que serve?</h3>
+                <p>Modificar o crédito e o consumo no país.</p>
+              </div>
+
+              <aside class="item-destaque">
+                <h3>Em resumo</h3>
+                <p>
+                  Com juros mais altos, o consumo pode cair. Com juros mais
+                  baixos, a economia aquece.
+                </p>
+                <a href="#" class="botao-ver-mais">Ver mais →</a>
+              </aside>
+            </article>
+
+            <article class="item-indicador revelar" id="pib">
+              <img
+                class="item-imagem"
+                src="../indicadores/assets/img/03_pib_grafico 1.png"
+                alt="Gráfico de barras crescente com uma seta laranja"
+              />
+
+              <div class="item-texto">
+                <span class="item-numero">03</span>
+                <h2>PIB e PIB per Capita</h2>
+                <p class="item-pergunta">Qual é o tamanho da economia?</p>
+                <p>
+                  O PIB mede toda a riqueza produzida pelo país em um ano. O PIB
+                  per capita mostra quanto, em média, cada pessoa produz.
+                </p>
+              </div>
+
+              <div class="item-info">
+                <img
+                  src="../indicadores/assets/icons/Interrogação.svg"
+                  alt=""
+                />
+                <h3>O que é?</h3>
+                <p>É o total de produção do país.</p>
+              </div>
+
+              <div class="item-info">
+                <img src="../indicadores/assets/icons/Engrenagem.svg" alt="" />
+                <h3>Como funciona?</h3>
+                <p>Soma tudo o que é produzido em um período.</p>
+              </div>
+
+              <div class="item-info">
+                <img src="../indicadores/assets/icons/Luz.svg" alt="" />
+                <h3>Para que serve?</h3>
+                <p>Mostrar o crescimento e o desenvolvimento do país.</p>
+              </div>
+
+              <aside class="item-destaque">
+                <h3>Você sabia?</h3>
+                <p>
+                  O Brasil é uma das maiores economias do mundo, e o PIB ajuda a
+                  medir isso.
+                </p>
+                <a href="#" class="botao-ver-mais">Ver mais →</a>
+              </aside>
+            </article>
+
+            <article class="item-indicador revelar" id="dolar">
+              <img
+                class="item-imagem"
+                src="../indicadores/assets/img/04_dolar_euro 1.png"
+                alt="Moedas de dólar e euro com setas de troca"
+              />
+
+              <div class="item-texto">
+                <span class="item-numero">04</span>
+                <h2>Dólar e Câmbio</h2>
+                <p class="item-pergunta">
+                  Por que a moeda estrangeira importa?
+                </p>
+                <p>
+                  O dólar é a moeda de referência internacional e influencia
+                  preços de produtos importados, viagens e o mercado financeiro.
+                </p>
+              </div>
+
+              <div class="item-info">
+                <img
+                  src="../indicadores/assets/icons/Interrogação.svg"
+                  alt=""
+                />
+                <h3>O que é?</h3>
+                <p>É a moeda de outros países.</p>
+              </div>
+
+              <div class="item-info">
+                <img src="../indicadores/assets/icons/Engrenagem.svg" alt="" />
+                <h3>Como funciona?</h3>
+                <p>A cotação do dólar é definida pelo mercado.</p>
+              </div>
+
+              <div class="item-info">
+                <img src="../indicadores/assets/icons/Luz.svg" alt="" />
+                <h3>Para que serve?</h3>
+                <p>Afeta o comércio, os preços e a inflação.</p>
+              </div>
+
+              <aside class="item-destaque">
+                <h3>Na prática</h3>
+                <p>
+                  Quando o dólar sobe, produtos importados podem ficar mais
+                  caros, como eletrônicos.
+                </p>
+                <a href="#" class="botao-ver-mais">Ver mais →</a>
+              </aside>
+            </article>
+
+            <article class="item-indicador revelar" id="desemprego">
+              <img
+                class="item-imagem"
+                src="../indicadores/assets/img/05_desemprego_maleta 1.png"
+                alt="Maleta azul de trabalho"
+              />
+
+              <div class="item-texto">
+                <span class="item-numero">05</span>
+                <h2>Desemprego</h2>
+                <p class="item-pergunta">
+                  O que significa e como ele é medido?
+                </p>
+                <p>
+                  O desemprego é a falta de trabalho para quem quer trabalhar e
+                  pode impactar a renda das famílias e o crescimento do país.
+                </p>
+              </div>
+
+              <div class="item-info">
+                <img
+                  src="../indicadores/assets/icons/Interrogação.svg"
+                  alt=""
+                />
+                <h3>O que é?</h3>
+                <p>É a falta de trabalho para quem procura.</p>
+              </div>
+
+              <div class="item-info">
+                <img src="../indicadores/assets/icons/Engrenagem.svg" alt="" />
+                <h3>Como funciona?</h3>
+                <p>
+                  Acontece com menos oportunidades, mudanças na economia, entre
+                  outros.
+                </p>
+              </div>
+
+              <div class="item-info">
+                <img src="../indicadores/assets/icons/Luz.svg" alt="" />
+                <h3>Para que serve?</h3>
+                <p>Ajuda a entender a situação do mercado de trabalho.</p>
+              </div>
+
+              <aside class="item-destaque">
+                <h3>Em destaque</h3>
+                <p>
+                  Uma taxa de desemprego alta pode indicar crescimento econômico
+                  desacelerado.
+                </p>
+                <a href="#" class="botao-ver-mais">Ver mais →</a>
+              </aside>
+            </article>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer" id="suporte">
+      <div class="footer-linha-cima"></div>
+      <div class="footer-container">
+        <div class="footer-marca">
+          <div class="footer-logo">
+            <img src="../assets/images/logo-econex.svg" alt="ECONEX" />
+          </div>
+
+          <div class="footer-redes-sociais">
+            <h3>Redes Sociais</h3>
+
+            <div class="footer-icones">
+              <a href="#" aria-label="Instagram">
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              </a>
+
+              <a href="#" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+
+              <a href="#" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Plataforma</h3>
+
+          <a href="#">Início</a>
+          <a href="#">Sobre nós</a>
+          <a href="#">Planos</a>
+          <a href="../../login/login.html">Login</a>
+          <a href="../../cadastro/cadastro.html">Cadastro</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Conteúdos</h3>
+
+          <a href="#">Indicadores</a>
+          <a href="#">Finanças públicas</a>
+          <a href="#">Brasil no Mundo</a>
+          <a href="#">Gráficos</a>
+          <a href="#">Tradutor Econômico</a>
+          <a href="#">Notícias Econômicas</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Contato</h3>
+
+          <a href="#">Suporte</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Institucional</h3>
+
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Termos de Uso</a>
+        </div>
+      </div>
+
+      <div class="footer-inferior">
+        <div class="footer-linha"></div>
+
+        <p>&copy; 2026 ECONEX — Todos os direitos reservados</p>
+      </div>
+    </footer>
+    <script src="indicadores.js"></script>
+  </body>
+</html>

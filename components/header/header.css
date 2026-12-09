@@ -1,0 +1,62 @@
+@import url("../../styles/global.css");
+
+.cabecalho {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  height: 70px;
+  background-color: var(--branco);
+  border-bottom: 2px solid var(--laranja);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+}
+
+.menu-principal ul {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.menu-principal a {
+  text-decoration: none;
+  color: var(--azul-escuro);
+  font-weight: 500;
+}
+
+.menu-principal a:hover {
+  color: var(--laranja);
+}
+
+.acoes {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-left: 1px solid var(--azul-escuro); /* novo: a linha */
+  padding-left: 24px; /* novo: afasta o Acessar da linha */
+}
+
+.acessar {
+  text-decoration: none;
+  color: var(--azul-escuro);
+}
+
+.acessar:hover {
+  color: var(--laranja);
+}
+
+.botao-cadastrar {
+  background-color: var(--laranja);
+  color: var(--branco);
+  text-decoration: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+}
+
+.botao-cadastrar:hover {
+  background-color: var(--azul-escuro);
+}
