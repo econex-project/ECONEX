@@ -1,4 +1,4 @@
-@import url("../../styles/global.css");
+@import url("../styles/global.css");
 
 .cabecalho {
   position: sticky;
@@ -733,83 +733,70 @@
    REFINAMENTO TIPOGRÁFICO
    ================================= */
 
-/* TÍTULOS DOS TÓPICOS */
 .titulo-topico h3 {
-  font-size: 25px;
+  font-size: 18px;
 }
 
-/* TEXTO DOS CONCEITOS */
-.topico-conceito p {
-  font-size: 20px;
-}
-
-/* DESCRIÇÃO DO CENÁRIO */
+.topico-conceito p,
 .descricao-cenario {
-  font-size: 20px;
+  font-size: 14px;
 }
 
-/* INDICADORES */
 .indicador-ipca h4 {
-  font-size: 20px;
+  font-size: 16px;
 }
 
 .indicador-ipca p {
-  font-size: 20px;
+  font-size: 12px;
 }
 
 .indicador-ipca span {
-  font-size: 22px;
+  font-size: 11px;
 }
 
-/* EXPLICAÇÃO DO CENÁRIO */
 .explicacao-cenario h4 {
-  font-size: 22px;
+  font-size: 13px;
 }
 
 .explicacao-cenario p {
-  font-size: 20px;
+  font-size: 11px;
 }
 
-/* VIDA REAL */
 .simulacao-vida-real {
-  font-size: 20px;
+  font-size: 14px;
 }
 
 .card-vida-real h3,
 .card-faixa-renda h3 {
-  font-size: 25px;
+  font-size: 18px;
 }
 
-/* CAIXAS EXPLICATIVAS */
 .caixa-explicacao {
-  font-size: 22px;
+  font-size: 12px;
 }
 
-/* FAIXAS */
 .faixa-valor {
-  font-size: 20px;
+  font-size: 12px;
 }
 
 .faixa-renda p {
-  font-size: 20px;
+  font-size: 11px;
 }
 
-/* TÓPICO 4 */
 .titulo-informacoes h3 {
-  font-size: 22px;
+  font-size: 16px;
 }
 
 .coluna-informacao h4 {
-  font-size: 20px;
+  font-size: 14px;
 }
 
 .coluna-informacao p {
-  font-size: 20px;
+  font-size: 12px;
 }
 
-/* BANNER */
 .texto-banner p {
-  font-size: 25px;
+  font-size: 14px;
 }
 
 /* ==========================================
@@ -1891,4 +1878,70 @@ img {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* ==========================================
+   AJUSTE DE LARGURA - EVITAR SCROLL HORIZONTAL
+   ========================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* APRESENTAÇÃO */
+.apresentacao-tradutor {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.apresentacao-texto {
+  min-width: 0;
+}
+
+.imagem-tradutor {
+  width: min(42vw, 500px);
+  max-width: 100%;
+  margin-left: 0;
+  transform: none;
+}
+
+/* MENU DE TÓPICOS */
+.nav-tradutor-lista {
+  width: 100%;
+  min-width: 0;
+}
+
+.nav-tradutor-lista a {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  font-size: 15px;
+}
+
+.nav-tradutor-lista a img {
+  width: 60px;
+  height: 60px;
+}
+
+/* CONTEÚDO */
+.conteudo-tradutor,
+.linha-topicos,
+.linha-impacto,
+.card-informacoes {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+img {
+  max-width: 100%;
 }

@@ -146,7 +146,8 @@ main {
 }
 
 .apresentacao-imagem {
-  width: 900%;
+  width: 100%;
+  max-width: 520px;
 }
 .apresentacao-texto,
 .apresentacao-imagem {
@@ -154,7 +155,8 @@ main {
 }
 
 .apresentacao-imagem img {
-  width: auto;
+  width: 100%;
+  max-width: 520px;
   height: auto;
   display: block;
   mix-blend-mode: multiply;
@@ -773,44 +775,47 @@ main {
   }
 }
 
-/* ECONEX - Ajustes ampliados de tipografia da Home
-   Cole este bloco AO FINAL do econex.css.
-   Somente tamanhos de texto; não altera layout nem responsividade. */
+/* ECONEX - Ajustes de tipografia da Home */
 
 /* Texto padrão */
 body {
-  font-size: 19px;
+  font-size: 16px;
 }
 
 /* Cabeçalho */
 .menu-principal ul {
-  font-size: 27px;
+  font-size: 17px;
 }
+
 .acessar,
 .botao-cadastrar {
-  font-size: 20px;
+  font-size: 16px;
 }
 
 /* Apresentação principal */
 .apresentacao-texto h1 {
-  font-size: 56px;
+  font-size: 42px;
 }
+
 .apresentacao-texto p {
-  font-size: 22px;
+  font-size: 17px;
 }
+
 .botao-hero {
-  font-size: 20px;
+  font-size: 16px;
 }
 
 /* Indicadores econômicos */
 .dados-rotulo {
-  font-size: 20px;
+  font-size: 16px;
 }
+
 .indicador-nome {
-  font-size: 19px;
+  font-size: 16px;
 }
+
 .indicador-valor {
-  font-size: 24px;
+  font-size: 21px;
 }
 
 /* Títulos e textos das seções */
@@ -819,7 +824,7 @@ body {
 .texto-mvv h2,
 .texto-guia h2,
 .chamada-texto h2 {
-  font-size: 46px;
+  font-size: 32px;
 }
 
 .textos-explorar p,
@@ -827,62 +832,72 @@ body {
 .texto-mvv p,
 .texto-guia p,
 .chamada-texto p {
-  font-size: 21px;
+  font-size: 16px;
 }
 
 /* Cards de exploração */
 .card h3 {
-  font-size: 26px;
+  font-size: 21px;
 }
+
 .card p,
 .botao-explorar {
-  font-size: 19px;
+  font-size: 16px;
 }
 
 /* Cards de valores, missão, visão e guia */
 .mini-card h3,
 .cards-mvv .mini-card h3 {
-  font-size: 24px;
+  font-size: 20px;
 }
+
 .mini-card p,
 .cards-mvv .mini-card p {
-  font-size: 19px;
+  font-size: 16px;
 }
+
 .cards-guia span {
-  font-size: 19px;
+  font-size: 16px;
 }
 
 /* Planos */
 .titulo-planos {
-  font-size: 42px;
+  font-size: 32px;
 }
+
 .plano h3 {
-  font-size: 42px;
+  font-size: 32px;
 }
+
 .plano-preco {
-  font-size: 42px;
+  font-size: 32px;
 }
+
 .plano-descricao,
 .plano li {
-  font-size: 19px;
+  font-size: 16px;
 }
+
 .botao-plano {
-  font-size: 19px;
+  font-size: 16px;
 }
+
 .selo-popular {
-  font-size: 18px;
+  font-size: 14px;
 }
 
 /* Rodapé */
 .footer-coluna h3,
 .footer-redes-sociais h3 {
-  font-size: 21px;
+  font-size: 18px;
 }
+
 .footer-coluna a {
-  font-size: 19px;
+  font-size: 15px;
 }
+
 .footer-inferior p {
-  font-size: 17px;
+  font-size: 14px;
 }
 
 /* Espaçamento entre a apresentação e os indicadores */
