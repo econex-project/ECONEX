@@ -67,18 +67,19 @@
   display: flex;
   align-items: center;
   justify-content: flex-start;
-  gap: 100px;
-  padding: 30px 5%;
+  gap: 10px;
+  padding: 20px 1%;
 }
 
 .apresentacao-texto {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  flex: 1.3;
+  gap: 12px;
 }
 
 .apresentacao-texto h1 {
-  color: var(--azul);
+  color: var(--azul-escuro);
   font-family: var(--fonte-principal);
   font-size: 50px;
   font-weight: 700;
@@ -86,17 +87,20 @@
 }
 
 .apresentacao-texto p {
-  color: var(--azul);
+  color: var(--azul-escuro);
   font-family: var(--fonte-principal);
-  font-size: 22px;
-  font-weight: 500;
-  width: 800px;
+  width: 100%;
+  max-width: 1250px;
+  font-size: 26px;
+  line-height: 1.5;
 }
 
 .imagem-tradutor {
-  width: 900px;
+  width: 600px;
   height: auto;
   object-fit: contain;
+  margin-left: auto;
+  transform: translateX(40px);
 }
 
 /* NAVEGAÇÃO DO TRADUTOR */
@@ -107,27 +111,1784 @@
 }
 
 .nav-tradutor-lista {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 8px;
+  justify-items: center;
+  gap: 10px 12px;
   list-style: none;
 }
 
 .nav-tradutor-lista a {
   display: flex;
+  position: relative;
   align-items: center;
   justify-content: center;
-  padding: 5px 9px;
-
+  width: 300px;
+  height: 60px;
+  box-sizing: border-box;
+  padding: 10px;
   color: var(--azul-escuro);
   font-family: var(--fonte-principal);
-  font-size: 11px;
+  font-size: 17px;
   font-weight: 500;
-
   text-decoration: none;
-  border: 1px solid var(--aqua);
+  border: 2px solid var(--aqua);
   border-radius: 20px;
   white-space: nowrap;
+  background-color: #f3f8ff;
+  box-shadow: 0 3px 8px rgba(23, 100, 217, 0.12);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.nav-tradutor-lista a:hover {
+  transform: scale(1.06);
+  background-color: #e8f2ff;
+  box-shadow: 0 8px 18px rgba(23, 100, 217, 0.22);
+  z-index: 2;
+}
+
+.nav-tradutor-lista:has(a:hover) a:not(:hover) {
+  opacity: 0.75;
+}
+
+.nav-tradutor-lista a img {
+  position: absolute;
+  left: 12px;
+
+  width: 80px;
+  height: 80px;
+
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.nav-tradutor-lista a[href="#parcerias"] {
+  text-indent: 40px;
+}
+
+.nav-tradutor-lista a[href="#mercado-trabalho"] {
+  text-indent: 40px;
+}
+
+.nav-tradutor-lista a[href="#comercio-exterior"] {
+  text-indent: 40px;
+}
+
+.nav-tradutor-lista a[href="#exportacao-importacao"] {
+  text-indent: 40px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.conteudo-tradutor {
+  width: 100%;
+  padding: 10px 6%;
+}
+
+/* CABEÇALHO DOS CONCEITOS */
+
+.cabecalho-conceito {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--azul-escuro);
+  border-radius: 16px;
+  background-color: var(--branco);
+  color: var(--azul);
+}
+
+.barra-titulo {
+  display: block;
+  width: 5px;
+  align-self: stretch;
+  flex-shrink: 0;
+
+  background-color: var(--azul-escuro);
+  border-radius: 5px;
+}
+
+/* LINHA DOS TÓPICOS 1 E 2 */
+.linha-topicos {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+/* TÓPICO 1 */
+.topico-conceito {
+  flex: 0 0 44%;
+  padding: 10px 16px;
+  border: 1px solid rgba(255, 127, 62, 0.65);
+  border-radius: 16px;
+  background-color: var(--branco);
+}
+
+/* TÍTULO E ÍCONE */
+.titulo-topico {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  margin-bottom: 2px;
+  padding-left: 8px;
+}
+
+.titulo-topico img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.titulo-topico h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--azul-escuro);
+}
+
+/* TEXTO DO CONCEITO */
+.topico-conceito p {
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--azul-escuro);
+}
+
+/* TÓPICO 2 */
+.topico-cenario {
+  flex: 1;
+  padding: 10px 16px;
+  border: 1px solid rgba(255, 127, 62, 0.65);
+  border-radius: 16px;
+  background-color: var(--branco);
+}
+
+.descricao-cenario {
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--azul-escuro);
+  margin-bottom: 6px;
+}
+
+.dados-cenario {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.indicador-ipca {
+  flex: 1;
+  text-align: center;
+  border: 1px solid var(--azul-escuro);
+  border-radius: 12px;
+  padding: 2px 4px;
+  color: var(--azul-escuro);
+}
+
+.indicador-ipca h4 {
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.indicador-ipca p {
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.indicador-ipca span {
+  display: block;
+  font-size: 10px;
+  line-height: 1.2;
+}
+
+.explicacao-cenario {
+  flex: 1;
+  padding-left: 4px;
+  color: var(--azul-escuro);
+}
+
+.explicacao-cenario h4 {
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+
+.explicacao-cenario p {
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+/* LINHA DO TÓPICO 3 */
+.linha-impacto {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* QUADRADO 1 - VIDA REAL */
+.card-vida-real {
+  flex: 1.35;
+  padding: 10px 16px;
+  border: 1px solid var(--aqua);
+  border-radius: 16px;
+  background-color: var(--branco);
+}
+
+.card-vida-real h3,
+.card-faixa-renda h3 {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--azul-escuro);
+  margin-bottom: 2px;
+  text-align: left;
+  padding-left: 8px;
+}
+
+/* CONTEÚDO INTERNO DA VIDA REAL */
+.conteudo-vida-real {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icone-vida-real {
+  width: 76px;
+  height: 120px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.simulacao-vida-real {
+  flex: 1;
+  color: var(--azul-escuro);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.valor-impacto {
+  display: block;
+  color: var(--laranja);
+  font-size: 28px;
+  line-height: 1.3;
+  margin-top: 2px;
+}
+
+.explicacoes-impacto {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.caixa-explicacao {
+  flex: 1;
+  padding: 5px 9px;
+  border: 1px solid rgba(255, 127, 62, 0.65);
+  border-radius: 12px;
+  background-color: var(--card-salmao);
+  color: var(--azul-escuro);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+/* QUADRADO 2 - FAIXA DE RENDA */
+.card-faixa-renda {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid var(--aqua);
+  border-radius: 16px;
+  background-color: var(--branco);
+}
+
+.lista-faixas {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.faixa-renda {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.faixa-valor {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 0 0 45%;
+  min-height: 38px;
+  padding: 3px 5px;
+  border-radius: 12px;
+  border: 1px solid rgba(42, 84, 148, 0.35);
+  color: var(--azul-escuro);
+  text-align: center;
+  font-size: 11px;
+  line-height: 1.25;
+}
+
+.faixa-valor strong {
+  font-weight: 600;
+}
+
+.faixa-renda p {
+  flex: 1;
+  color: var(--azul-escuro);
+  font-size: 10px;
+  line-height: 1.3;
+}
+
+.faixa-salmao {
+  background-color: var(--card-salmao);
+}
+
+.faixa-amarela {
+  background-color: #f9e4b9;
+}
+
+.faixa-turquesa {
+  background-color: var(--card-turquesa);
+}
+
+.faixa-azul {
+  background-color: var(--card-azul);
+}
+
+/* TÓPICO 4 - O QUE VOCÊ PRECISA SABER */
+.card-informacoes {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px 14px;
+  border: 1px solid rgba(42, 84, 148, 0.65);
+  border-radius: 16px;
+  background-color: var(--branco);
+  color: var(--azul-escuro);
+}
+
+/* TÍTULO PRINCIPAL */
+.titulo-informacoes {
+  display: flex;
+  align-items: center;
+  flex: 0 0 12%;
+  padding: 0 12px 0 0;
+}
+
+.titulo-informacoes h3 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* COLUNAS DE CONTEÚDO */
+.coluna-informacao {
+  flex: 1;
+  padding: 5px 10px;
+  min-width: 0;
+}
+
+.coluna-informacao h4 {
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 2px;
+}
+
+.coluna-informacao p {
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+/* DIVISÓRIAS */
+.coluna-informacao:not(:first-of-type) {
+  border-left: 2px solid var(--azul-escuro);
+}
+
+/* BANNER FINAL */
+.banner-cotidiano {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  min-height: 175px;
+  margin-top: 12px;
+  padding: 20px 30px;
+  background-color: var(--azul-escuro);
+  border-radius: 16px;
+  color: var(--branco);
+}
+
+/* ÍCONE DA LÂMPADA */
+.icone-lampada {
+  width: 105px;
+  height: 120px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* DIVISÓRIA AMARELA */
+.divisoria-banner {
+  width: 4px;
+  align-self: stretch;
+  margin: 10px 18px;
+  background-color: #ffbd35;
+  border-radius: 5px;
+}
+
+/* TEXTO */
+.texto-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-right: 35px;
+}
+
+.texto-banner h2 {
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.texto-banner p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* DETALHE DECORATIVO */
+.detalhe-banner {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+.secao-conceito {
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* CENÁRIO - PARCERIAS COMERCIAIS */
+
+.dados-extras {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(110px, 1.2fr);
+  align-items: center;
+  gap: 6px;
+}
+
+.dados-extras .indicador-ipca {
+  min-width: 0;
+}
+
+.dados-extras .indicador-quarto-parcerias {
+  grid-column: 2;
+}
+
+.dados-extras .explicacao-parcerias {
+  grid-column: 4;
+  grid-row: 1 / 3;
+}
+
+/* LAYOUT UNIVERSAL - CENÁRIOS COM DADOS EXTRAS */
+
+.dados-extras {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(110px, 1.2fr);
+  align-items: center;
+  gap: 6px;
+}
+
+.dados-extras .indicador-ipca {
+  min-width: 0;
+}
+
+.dados-extras .card-extra {
+  grid-column: 1 / 4;
+}
+
+.dados-extras .explicacao-cenario {
+  grid-column: 4;
+  grid-row: 1 / 3;
+}
+
+.footer {
+  background-color: var(--branco);
+}
+
+.footer-linha-cima {
+  width: 100%;
+  height: 3px;
+  background-color: var(--laranja);
+  margin-bottom: 20px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.6fr repeat(4, 1fr);
+  align-items: start;
+  gap: 30px;
+  padding: 40px 48px;
+}
+
+.footer-coluna {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.footer-coluna h3 {
+  color: var(--laranja);
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.footer-coluna a {
+  color: var(--azul-escuro);
+  font-size: var(--fonte-pequena);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-coluna a:hover {
+  color: var(--laranja);
+}
+
+.footer-marca {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.footer-logo img {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  display: block;
+  margin-left: -30px;
+}
+.footer-redes-sociais {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.footer-redes-sociais h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--laranja);
+}
+
+.footer-icones {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-icones a {
+  color: var(--azul-escuro);
+  font-size: 28px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-icones a:hover {
+  color: var(--laranja);
+}
+
+.footer-inferior {
+  padding: 25px 0 18px;
+  text-align: center;
+}
+
+.footer-linha {
+  height: 3px;
+  background-color: var(--laranja);
+  margin-bottom: 20px;
+}
+
+.footer-inferior p {
+  color: var(--azul-escuro);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* =================================
+   REFINAMENTO TIPOGRÁFICO
+   ================================= */
+
+/* TÍTULOS DOS TÓPICOS */
+.titulo-topico h3 {
+  font-size: 25px;
+}
+
+/* TEXTO DOS CONCEITOS */
+.topico-conceito p {
+  font-size: 20px;
+}
+
+/* DESCRIÇÃO DO CENÁRIO */
+.descricao-cenario {
+  font-size: 20px;
+}
+
+/* INDICADORES */
+.indicador-ipca h4 {
+  font-size: 20px;
+}
+
+.indicador-ipca p {
+  font-size: 20px;
+}
+
+.indicador-ipca span {
+  font-size: 22px;
+}
+
+/* EXPLICAÇÃO DO CENÁRIO */
+.explicacao-cenario h4 {
+  font-size: 22px;
+}
+
+.explicacao-cenario p {
+  font-size: 20px;
+}
+
+/* VIDA REAL */
+.simulacao-vida-real {
+  font-size: 20px;
+}
+
+.card-vida-real h3,
+.card-faixa-renda h3 {
+  font-size: 25px;
+}
+
+/* CAIXAS EXPLICATIVAS */
+.caixa-explicacao {
+  font-size: 22px;
+}
+
+/* FAIXAS */
+.faixa-valor {
+  font-size: 20px;
+}
+
+.faixa-renda p {
+  font-size: 20px;
+}
+
+/* TÓPICO 4 */
+.titulo-informacoes h3 {
+  font-size: 22px;
+}
+
+.coluna-informacao h4 {
+  font-size: 20px;
+}
+
+.coluna-informacao p {
+  font-size: 20px;
+}
+
+/* BANNER */
+.texto-banner p {
+  font-size: 25px;
+}
+
+/* ==========================================
+   SEÇÃO 01 - INFLAÇÃO E IPCA
+   AJUSTE INDIVIDUAL DOS ÍCONES
+   ========================================== */
+
+/* TÓPICO 1 - ENTENDA O CONCEITO */
+#inflacao .topico-conceito .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 2 - ENTENDA O CENÁRIO */
+#inflacao .topico-cenario .titulo-topico img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 3 - VIDA REAL */
+#inflacao .icone-vida-real {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   SEÇÃO 02 - SELIC E JUROS
+   AJUSTE INDIVIDUAL DOS ÍCONES
+   ========================================== */
+
+/* TÓPICO 1 - ENTENDA O CONCEITO */
+#selic .topico-conceito .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 2 - ENTENDA O CENÁRIO */
+#selic .topico-cenario .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 3 - VIDA REAL */
+#selic .icone-vida-real {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   SEÇÃO 03 - PIB E PIB PER CAPITA
+   AJUSTE INDIVIDUAL DOS ÍCONES
+   ========================================== */
+
+/* TÓPICO 1 - ENTENDA O CONCEITO */
+#pib .topico-conceito .titulo-topico img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 2 - ENTENDA O CENÁRIO */
+#pib .topico-cenario .titulo-topico img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 3 - VIDA REAL */
+#pib .icone-vida-real {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   SEÇÃO 04 - DÓLAR E CÂMBIO
+   AJUSTE INDIVIDUAL DOS ÍCONES
+   ========================================== */
+
+/* TÓPICO 1 - ENTENDA O CONCEITO */
+#dolar .topico-conceito .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 2 - ENTENDA O CENÁRIO */
+#dolar .topico-cenario .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 3 - VIDA REAL */
+#dolar .icone-vida-real {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   SEÇÃO 05 - COMÉRCIO EXTERIOR
+   AJUSTE INDIVIDUAL DOS ÍCONES
+   ========================================== */
+
+/* TÓPICO 1 - ENTENDA O CONCEITO */
+#comercio-exterior .topico-conceito .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 2 - ENTENDA O CENÁRIO */
+#comercio-exterior .topico-cenario .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 3 - VIDA REAL */
+#comercio-exterior .icone-vida-real {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   SEÇÃO 06 - PARCERIAS COMERCIAIS
+   AJUSTE INDIVIDUAL DOS ÍCONES
+   ========================================== */
+
+/* TÓPICO 1 - ENTENDA O CONCEITO */
+#parcerias .topico-conceito .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 2 - ENTENDA O CENÁRIO */
+#parcerias .topico-cenario .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 3 - VIDA REAL */
+#parcerias .icone-vida-real {
+  width: 110px !important;
+  height: 110px !important;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+/* SEÇÃO 06 - AJUSTE DE POSIÇÃO DOS ÍCONES DO TÓPICO 3 */
+
+/* Imagem de cima: sobe um pouco */
+#parcerias .conteudo-vida-real > div > img:first-child {
+  transform: translateY(-40px);
+}
+
+/* Imagem de baixo: desce um pouco */
+#parcerias .conteudo-vida-real > div > img:last-child {
+  transform: translateY(40px);
+}
+/* SEÇÃO 06 - AUMENTAR ÍCONE DO BANNER */
+#parcerias .banner-cotidiano .icone-lampada {
+  width: 200px;
+  height: 120px;
+  object-fit: contain;
+}
+
+/* ==========================================
+   SEÇÃO 07 - PRINCIPAIS PRODUTOS
+   AJUSTE INDIVIDUAL DOS ÍCONES
+   ========================================== */
+
+/* TÓPICO 1 - ENTENDA O CONCEITO */
+#produtos-comerciais .topico-conceito .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 2 - ENTENDA O CENÁRIO */
+#produtos-comerciais .topico-cenario .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 3 - VIDA REAL */
+#produtos-comerciais .icone-vida-real {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+/* SEÇÃO 07 - NAVIO CENTRALIZADO ABAIXO DOS BANNERS */
+#produtos-comerciais .explicacoes-impacto > img.icone-vida-real {
+  align-self: center;
+  margin-top: 4px;
+}
+
+/* ==========================================
+   SEÇÃO 08 - MERCADO DE TRABALHO
+   AJUSTE INDIVIDUAL DOS ÍCONES
+   ========================================== */
+
+/* TÓPICO 1 - ENTENDA O CONCEITO */
+#mercado-trabalho .topico-conceito .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 2 - ENTENDA O CENÁRIO */
+#mercado-trabalho .topico-cenario .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 3 - VIDA REAL */
+#mercado-trabalho .icone-vida-real {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   SEÇÃO 09 - CONTAS PÚBLICAS
+   AJUSTE INDIVIDUAL DOS ÍCONES
+   ========================================== */
+
+/* TÓPICO 1 - ENTENDA O CONCEITO */
+#contas-publicas .topico-conceito .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 2 - ENTENDA O CENÁRIO */
+#contas-publicas .topico-cenario .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 3 - VIDA REAL */
+#contas-publicas .icone-vida-real {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   SEÇÃO 10 - DÍVIDA PÚBLICA
+   AJUSTE INDIVIDUAL DOS ÍCONES
+   ========================================== */
+
+/* TÓPICO 1 - ENTENDA O CONCEITO */
+#divida-publica .topico-conceito .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 2 - ENTENDA O CENÁRIO */
+#divida-publica .topico-cenario .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 3 - VIDA REAL */
+#divida-publica .icone-vida-real {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+/* SEÇÃO 10 - CENTRALIZAR CARRINHO DO TÓPICO 3 */
+#divida-publica .explicacoes-impacto > img.icone-vida-real {
+  align-self: center;
+  margin-top: 6px;
+}
+
+/* ==========================================
+   SEÇÃO 11 - SUPERÁVIT E DÉFICIT
+   AJUSTE INDIVIDUAL DOS ÍCONES
+   ========================================== */
+
+/* TÓPICO 1 - ENTENDA O CONCEITO */
+#superavit-deficit .topico-conceito .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 2 - ENTENDA O CENÁRIO */
+#superavit-deficit .topico-cenario .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 3 - VIDA REAL */
+#superavit-deficit .icone-vida-real {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   SEÇÃO 12 - NOTÍCIAS ECONÔMICAS
+   AJUSTE INDIVIDUAL DOS ÍCONES
+   ========================================== */
+
+/* TÓPICO 1 - ENTENDA O CONCEITO */
+#noticias-economicas .topico-conceito .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 2 - ENTENDA O CENÁRIO */
+#noticias-economicas .topico-cenario .titulo-topico img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* TÓPICO 3 - VIDA REAL */
+#noticias-economicas .icone-vida-real {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* ESPAÇAMENTO ENTRE OS CARDS DO TÓPICO 3 - TODAS AS SEÇÕES */
+.explicacoes-impacto {
+  gap: 15px;
+}
+
+/* ==========================================
+   RESPONSIVIDADE - TRADUTOR ECONÔMICO
+   ========================================== */
+
+/* Ajustes gerais */
+.conteudo-tradutor,
+.secao-conceito,
+.linha-topicos,
+.linha-impacto,
+.card-informacoes {
+  min-width: 0;
+}
+
+.secao-conceito {
+  scroll-margin-top: 90px;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* ==========================================
+   TABLETS - ATÉ 1024px
+   ========================================== */
+
+@media (max-width: 1024px) {
+  /* CABEÇALHO */
+  .cabecalho {
+    padding: 0 16px;
+  }
+
+  .logo {
+    max-width: 150px;
+  }
+
+  .menu-principal ul {
+    gap: 18px;
+    font-size: 19px;
+  }
+
+  .acoes {
+    gap: 10px;
+    padding-left: 14px;
+  }
+
+  /* APRESENTAÇÃO */
+  .apresentacao-tradutor {
+    padding: 25px 3%;
+    gap: 20px;
+  }
+
+  .apresentacao-texto h1 {
+    font-size: 40px;
+  }
+
+  .apresentacao-texto p {
+    font-size: 21px;
+  }
+
+  .imagem-tradutor {
+    width: 45%;
+    transform: none;
+  }
+
+  /* NAVEGAÇÃO */
+  .nav-tradutor-lista {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .nav-tradutor-lista a {
+    width: 100%;
+    min-height: 65px;
+    height: auto;
+    font-size: 15px;
+    white-space: normal;
+    padding: 10px 8px 10px 55px;
+  }
+
+  .nav-tradutor-lista a img {
+    width: 55px;
+    height: 55px;
+    left: 4px;
+  }
+
+  .nav-tradutor-lista a[href="#parcerias"],
+  .nav-tradutor-lista a[href="#mercado-trabalho"],
+  .nav-tradutor-lista a[href="#comercio-exterior"],
+  .nav-tradutor-lista a[href="#exportacao-importacao"] {
+    text-indent: 0;
+  }
+
+  /* CONTEÚDO */
+  .conteudo-tradutor {
+    padding: 10px 3%;
+  }
+
+  .linha-topicos,
+  .linha-impacto {
+    flex-direction: column;
+  }
+
+  .topico-conceito,
+  .topico-cenario,
+  .card-vida-real,
+  .card-faixa-renda {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+
+  /* CENÁRIOS */
+  .dados-cenario {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .dados-extras {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dados-extras .card-extra {
+    grid-column: auto;
+  }
+
+  .dados-extras .indicador-quarto-parcerias {
+    grid-column: auto;
+  }
+
+  .dados-extras .explicacao-cenario,
+  .dados-extras .explicacao-parcerias {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+
+  /* VIDA REAL */
+  .conteudo-vida-real {
+    flex-wrap: wrap;
+  }
+
+  .simulacao-vida-real {
+    flex: 1 1 60%;
+  }
+
+  .explicacoes-impacto {
+    flex: 1 1 100%;
+  }
+
+  /* INFORMAÇÕES */
+  .card-informacoes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .titulo-informacoes {
+    grid-column: 1 / -1;
+    padding: 0;
+  }
+
+  .coluna-informacao {
+    padding: 10px;
+  }
+
+  .coluna-informacao:not(:first-of-type) {
+    border-left: none;
+  }
+
+  /* BANNER */
+  .banner-cotidiano {
+    padding: 20px;
+  }
+
+  .icone-lampada {
+    width: 85px;
+  }
+
+  .texto-banner {
+    padding-right: 20px;
+  }
+
+  .texto-banner h2 {
+    font-size: 22px;
+  }
+
+  .texto-banner p {
+    font-size: 18px;
+  }
+
+  /* RODAPÉ */
+  .footer-container {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    padding: 35px 25px;
+  }
+
+  .footer-marca {
+    grid-column: 1 / -1;
+  }
+
+  .footer-logo img {
+    margin-left: 0;
+  }
+}
+
+/* ==========================================
+   CELULARES - ATÉ 767px
+   ========================================== */
+
+@media (max-width: 767px) {
+  /* CABEÇALHO */
+  .cabecalho {
+    height: auto;
+    min-height: 70px;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 16px;
+  }
+
+  .logo-link {
+    order: 1;
+  }
+
+  .logo {
+    width: 125px;
+  }
+
+  .acoes {
+    order: 2;
+    border-left: none;
+    padding-left: 0;
+    gap: 12px;
+    font-size: 14px;
+  }
+
+  .botao-cadastrar {
+    padding: 7px 12px;
+  }
+
+  .menu-principal {
+    order: 3;
+    width: 100%;
+  }
+
+  .menu-principal ul {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+    font-size: 15px;
+  }
+
+  /* APRESENTAÇÃO */
+  .apresentacao-tradutor {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px 15px;
+    gap: 15px;
+  }
+
+  .apresentacao-texto {
+    align-items: center;
+    width: 100%;
+  }
+
+  .apresentacao-texto h1 {
+    font-size: 32px;
+  }
+
+  .apresentacao-texto p {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .imagem-tradutor {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: 0 auto;
+    transform: none;
+  }
+
+  /* NAVEGAÇÃO DOS TÓPICOS */
+  .nav-tradutor {
+    padding: 10px 16px 20px;
+  }
+
+  .nav-tradutor-lista {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .nav-tradutor-lista a {
+    min-height: 68px;
+    height: 100%;
+    width: 100%;
+    padding: 8px 6px;
+    font-size: 13px;
+    text-align: center;
+    flex-direction: column;
+    gap: 3px;
+    border-radius: 13px;
+  }
+
+  .nav-tradutor-lista a img {
+    position: static;
+    width: 36px;
+    height: 36px;
+  }
+
+  .nav-tradutor-lista a[href="#parcerias"],
+  .nav-tradutor-lista a[href="#mercado-trabalho"],
+  .nav-tradutor-lista a[href="#comercio-exterior"],
+  .nav-tradutor-lista a[href="#exportacao-importacao"] {
+    text-indent: 0;
+  }
+
+  .nav-tradutor-lista a:hover {
+    transform: none;
+  }
+
+  .nav-tradutor-lista:has(a:hover) a:not(:hover) {
+    opacity: 1;
+  }
+
+  /* CONTEÚDO PRINCIPAL */
+  .conteudo-tradutor {
+    padding: 10px 14px;
+  }
+
+  .secao-conceito {
+    gap: 12px;
+    margin-bottom: 25px;
+    scroll-margin-top: 15px;
+  }
+
+  /* CABEÇALHO DOS CONCEITOS */
+  .cabecalho-conceito {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .texto-cabecalho h2 {
+    font-size: 21px;
+    line-height: 1.3;
+  }
+
+  .texto-cabecalho p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  /* TÓPICOS 1 E 2 */
+  .linha-topicos {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .topico-conceito,
+  .topico-cenario {
+    width: 100%;
+    padding: 14px;
+  }
+
+  .titulo-topico {
+    padding-left: 0;
+    gap: 8px;
+  }
+
+  .titulo-topico img {
+    width: 55px !important;
+    height: 55px !important;
+  }
+
+  .titulo-topico h3 {
+    font-size: 19px;
+    line-height: 1.3;
+  }
+
+  .topico-conceito p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .descricao-cenario {
+    font-size: 16px;
+  }
+
+  /* INDICADORES */
+  .dados-cenario {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .dados-extras {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .indicador-ipca {
+    min-width: 0;
+    padding: 8px 5px;
+    overflow-wrap: anywhere;
+  }
+
+  .indicador-ipca h4 {
+    font-size: 18px;
+  }
+
+  .indicador-ipca p {
+    font-size: 14px;
+  }
+
+  .indicador-ipca span {
+    font-size: 12px;
+  }
+
+  .explicacao-cenario {
+    grid-column: 1 / -1;
+    padding: 8px 0;
+  }
+
+  .explicacao-cenario h4 {
+    font-size: 17px;
+  }
+
+  .explicacao-cenario p {
+    font-size: 15px;
+  }
+
+  /* TÓPICO 3 - VIDA REAL */
+  .linha-impacto {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 0;
+  }
+
+  .card-vida-real,
+  .card-faixa-renda {
+    width: 100%;
+    padding: 14px;
+  }
+
+  .card-vida-real h3,
+  .card-faixa-renda h3 {
+    font-size: 19px;
+    line-height: 1.3;
+    padding-left: 0;
+    text-align: left;
+  }
+
+  .conteudo-vida-real {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .icone-vida-real {
+    width: 75px !important;
+    height: 75px !important;
+    align-self: center;
+    transform: none !important;
+    margin: 0 !important;
+  }
+
+  .simulacao-vida-real {
+    width: 100%;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .valor-impacto {
+    font-size: 25px;
+  }
+
+  .explicacoes-impacto {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .caixa-explicacao {
+    font-size: 15px;
+    padding: 10px;
+    line-height: 1.45;
+  }
+
+  /* FAIXAS DE RENDA */
+  .lista-faixas {
+    gap: 9px;
+  }
+
+  .faixa-renda {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .faixa-valor {
+    width: 100%;
+    flex: 1 1 auto;
+    min-height: 42px;
+    padding: 8px;
+    font-size: 15px;
+  }
+
+  .faixa-renda p {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  /* TÓPICO 4 - INFORMAÇÕES */
+  .card-informacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .titulo-informacoes {
+    flex: none;
+  }
+
+  .titulo-informacoes h3 {
+    font-size: 19px;
+  }
+
+  .coluna-informacao {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(42, 84, 148, 0.25);
+  }
+
+  .coluna-informacao h4 {
+    font-size: 16px;
+    text-align: left;
+  }
+
+  .coluna-informacao p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .coluna-informacao:not(:first-of-type) {
+    border-left: none;
+  }
+
+  /* BANNER FINAL */
+  .banner-cotidiano {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: auto;
+    padding: 20px 16px;
+    gap: 12px;
+  }
+
+  .icone-lampada,
+  #parcerias .banner-cotidiano .icone-lampada {
+    width: 85px;
+    height: 85px;
+  }
+
+  .divisoria-banner {
+    width: 65%;
+    height: 3px;
+    align-self: center;
+    margin: 0;
+  }
+
+  .texto-banner {
+    padding: 0;
+    gap: 8px;
+  }
+
+  .texto-banner h2 {
+    font-size: 20px;
+  }
+
+  .texto-banner p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .detalhe-banner {
+    width: 35px;
+    height: 35px;
+    top: 8px;
+    right: 8px;
+  }
+
+  /* RODAPÉ */
+  .footer-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 15px;
+    padding: 25px 20px;
+  }
+
+  .footer-marca {
+    grid-column: 1 / -1;
+    gap: 15px;
+  }
+
+  .footer-logo img {
+    width: 180px;
+    margin-left: 0;
+  }
+
+  .footer-coluna h3 {
+    font-size: 16px;
+  }
+
+  .footer-coluna a {
+    font-size: 14px;
+  }
+
+  .footer-redes-sociais h3 {
+    font-size: 16px;
+  }
+
+  .footer-icones {
+    gap: 15px;
+  }
+
+  .footer-icones a {
+    font-size: 24px;
+  }
+
+  .footer-inferior {
+    padding: 15px 10px;
+  }
+
+  .footer-inferior p {
+    font-size: 12px;
+  }
+}
+
+/* ==========================================
+   CELULARES PEQUENOS - ATÉ 380px
+   ========================================== */
+
+@media (max-width: 380px) {
+  .apresentacao-texto h1 {
+    font-size: 27px;
+  }
+
+  .menu-principal ul {
+    gap: 8px 15px;
+    font-size: 14px;
+  }
+
+  .acoes {
+    font-size: 12px;
+  }
+
+  .botao-cadastrar {
+    padding: 6px 9px;
+  }
+
+  .nav-tradutor-lista {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-tradutor-lista a {
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: left;
+    padding: 8px 12px;
+    gap: 10px;
+  }
+
+  .nav-tradutor-lista a img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .dados-cenario,
+  .dados-extras {
+    grid-template-columns: 1fr;
+  }
+
+  .explicacao-cenario {
+    grid-column: auto;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================
+   ACESSIBILIDADE - MOVIMENTO REDUZIDO
+   ========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
