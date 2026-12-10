@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brasil no Mundo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <a href="#inicio" class="logo-link">
+        <img
+          src="../../assets/images/logo-econex.svg"
+          alt="Econex"
+          class="logo"
+        />
+      </a>
+
+      <nav class="menu-principal">
+        <ul>
+          <li><a href="../home/index.html">Início</a></li>
+          <li><a href="../home/index.html#sobre">Sobre nós</a></li>
+          <li><a href="../home/index.html#planos">Planos</a></li>
+        </ul>
+      </nav>
+
+      <!-- Ações para visitantes -->
+      <div class="acoes" id="acoes-visitante">
+        <a href="../login/login.html" class="acessar">Acessar</a>
+        <a href="../cadastro/cadastro.html" class="botao-cadastrar">
+          Cadastrar
+        </a>
+      </div>
+
+      <!-- Ação para usuários logados -->
+      <div class="acoes" id="acoes-usuario" style="display: none">
+        <button
+          type="button"
+          class="perfil-usuario"
+          id="botao-sair"
+          title="Sair da conta"
+        >
+          <i data-lucide="user-round"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="brasil">
+        <div class="brasil-texto">
+          <h1 class="titulo-secao">Brasil no Mundo</h1>
+          <p>
+            Nenhum país produz tudo o que consome. O comércio exterior conecta a
+            produção brasileira ao mercado global, trazendo divisas (dólares),
+            tecnologia e influenciando diretamente os empregos no campo, na
+            indústria e os preços nas prateleiras.
+          </p>
+        </div>
+
+        <img
+          src="../assets/images/mundo-aviao.svg"
+          alt="Mundo avião navio"
+          class="banner-brasil"
+        />
+      </section>
+
+      <section class="destaques">
+        <article class="card-conteudo">
+          <img
+            src="../assets/images/planetinha.svg"
+            alt="Planeta card destaque"
+            class="icone-participacao"
+          />
+
+          <div class="card-destaque">
+            <h3>Participação Global</h3>
+            <strong>~1,4%</strong>
+            <p>
+              Das exportações mundiais de mercadorias, no ranking entre os 25
+              maiores.
+            </p>
+          </div>
+        </article>
+
+        <article class="agro-conteudo">
+          <img src="../assets/images/agro.svg" alt="" class="icone-agro" />
+
+          <div class="agro-destaque">
+            <h3>Liderança Agro & Mineral</h3>
+            <strong>Top 1 a 3</strong>
+            <p>
+              Maior exportador mundial de soja, açúcar, café, suco de laranja,
+              carne bovina e de frango..
+            </p>
+          </div>
+        </article>
+
+        <article class="balanca-conteudo">
+          <img
+            src="../assets/images/balanca.svg"
+            alt=""
+            class="icone-balanca"
+          />
+
+          <div class="balanca-destaque">
+            <h3>Balança Comercial</h3>
+            <strong>Superavitária</strong>
+            <p>
+              O Brasil exporta (vende) mais bens do que importa (compra),
+              gerando saldo positivo em dólares.
+            </p>
+          </div>
+        </article>
+
+        <article class="parceiro-conteudo">
+          <img
+            src="../assets/images/maos-parceiros.svg"
+            alt=""
+            class="icone-parceiro"
+          />
+
+          <div class="parceiro-destaque">
+            <h3>Principal Parceiro</h3>
+            <strong>China</strong>
+            <p>
+              Destino de cerca de 28% a 30% de tudo o que o Brasil vende para o
+              exterior.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section class="paineis" aria-label="Comércio exterior do Brasil">
+        <!-- Painel da esquerda: Pauta Comercial (com abas) -->
+        <article class="painel painel-pauta" data-estado="exportacoes">
+          <header class="cabecalho">
+            <a href="#inicio" class="logo-link">
+              <img
+                src="../../assets/images/logo-econex.svg"
+                alt="Econex"
+                class="logo"
+              />
+            </a>
+
+            <nav class="menu-principal">
+              <ul>
+                <li><a href="../home/index.html">Início</a></li>
+                <li><a href="../home/index.html#sobre">Sobre nós</a></li>
+                <li><a href="../home/index.html#planos">Planos</a></li>
+              </ul>
+            </nav>
+
+            <div class="acoes">
+              <a href="../login/login.html" class="acessar">Acessar</a>
+              <a href="../../cadastro/cadastro.html" class="botao-cadastrar"
+                >Cadastrar</a
+              >
+            </div>
+          </header>
+
+          <div class="painel-corpo">
+            <div class="abas" role="tablist" aria-label="Tipo de comércio">
+              <button
+                class="aba aba-exp"
+                role="tab"
+                id="aba-exportacoes"
+                aria-selected="true"
+                aria-controls="pauta-conteudo"
+                data-alvo="exportacoes"
+              >
+                Exportações(Vendas)
+              </button>
+              <button
+                class="aba aba-imp"
+                role="tab"
+                id="aba-importacoes"
+                aria-selected="false"
+                aria-controls="pauta-conteudo"
+                data-alvo="importacoes"
+              >
+                Importações(Compras)
+              </button>
+            </div>
+
+            <!-- o JS preenche este bloco -->
+            <div id="pauta-conteudo" role="tabpanel" aria-live="polite">
+              <p class="pauta-descricao"></p>
+              <ol class="pauta-lista"></ol>
+            </div>
+
+            <p class="pauta-fonte">
+              Fonte: Secretaria de Comércio Exterior (Secex / MDIC) — Dados
+              estruturais consolidados.
+            </p>
+          </div>
+        </article>
+
+        <!-- Painel da direita: Geografia do Comércio -->
+        <article class="painel painel-geo">
+          <header class="painel-topo">
+            <img
+              src="../assets/images/planetinha-parceiros.svg"
+              alt=""
+              class="painel-icone"
+            />
+            <div>
+              <h2 class="painel-titulo">Geografia do Comércio</h2>
+              <p class="painel-subtitulo">Principais Parceiros Comerciais</p>
+            </div>
+          </header>
+
+          <div class="painel-corpo">
+            <p class="geo-intro">
+              Com quem o Brasil mais negocia produtos e serviços:
+            </p>
+
+            <ul class="geo-lista">
+              <li class="geo-item">
+                <img
+                  src="../assets/images/china.svg"
+                  alt="Bandeira da China"
+                  class="geo-bandeira"
+                />
+                <div>
+                  <h3>1. China</h3>
+                  <p>
+                    Compra principalmente soja, minério de ferro, petróleo e
+                    carnes. Vende eletrônicos, máquinas e insumos químicos.
+                  </p>
+                </div>
+              </li>
+              <li class="geo-item">
+                <img
+                  src="../assets/images/usa.svg"
+                  alt="Bandeira dos Estados Unidos"
+                  class="geo-bandeira"
+                />
+                <div>
+                  <h3>2. Estados Unidos</h3>
+                  <p>
+                    Destaca-se pelo comércio de alto valor agregado: o Brasil
+                    exporta aeronaves, aço, café e petróleo, e importa turbinas,
+                    combustíveis e fármacos.
+                  </p>
+                </div>
+              </li>
+              <li class="geo-item">
+                <img
+                  src="../assets/images/uniao-europeia.svg"
+                  alt="Bandeira da União Europeia"
+                  class="geo-bandeira"
+                />
+                <div>
+                  <h3>3. União Europeia</h3>
+                  <p>
+                    Importante comprador de café, farelo de soja, celulose e
+                    minérios, e fornecedor de medicamentos e tecnologia
+                    industrial.
+                  </p>
+                </div>
+              </li>
+              <li class="geo-item">
+                <img
+                  src="../assets/images/argentina.svg"
+                  alt="Bandeira da Argentina"
+                  class="geo-bandeira"
+                />
+                <div>
+                  <h3>4. Argentina e Mercosul</h3>
+                  <p>
+                    Fundamental para a indústria brasileira: compram automóveis,
+                    autopeças e manufaturados do Brasil.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- BLOCO 2: como o comércio exterior afeta a vida -->
+      <section class="impacto" aria-labelledby="titulo-impacto">
+        <header class="impacto-topo">
+          <img
+            src="../assets/images/comercio-exterioir.svg"
+            alt=""
+            class="impacto-icone"
+          />
+          <div>
+            <h2 id="titulo-impacto" class="impacto-titulo">
+              Como o Comércio Exterior afeta a vida de quem mora no Brasil?
+            </h2>
+            <p class="impacto-sub">
+              Mesmo que você nunca tenha importado um produto diretamente, o
+              comércio internacional influencia quatro pilares da sua rotina:
+            </p>
+          </div>
+        </header>
+
+        <ol class="pilares">
+          <li class="pilar">
+            <div class="pilar-topo">
+              <span class="pilar-numero">1</span>
+              <h3 class="pilar-titulo">Produção e Emprego</h3>
+            </div>
+            <div class="pilar-corpo">
+              <img
+                src="../assets/images/producao.svg"
+                alt=""
+                class="pilar-icone"
+              />
+              <p>
+                Setores exportadores empregam milhões de trabalhadores no campo,
+                nas indústrias, nos portos e no transporte rodoviário.
+              </p>
+            </div>
+          </li>
+          <li class="pilar">
+            <div class="pilar-topo">
+              <span class="pilar-numero">2</span>
+              <h3 class="pilar-titulo">Preços Internos</h3>
+            </div>
+            <div class="pilar-corpo">
+              <img
+                src="../assets/images/carrinho.svg"
+                alt=""
+                class="pilar-icone"
+              />
+              <p>
+                Produtos como soja, milho, carne e petróleo têm preços cotados
+                em dólar no mundo. Se o preço internacional dispara, o custo no
+                mercado interno também tende a subir.
+              </p>
+            </div>
+          </li>
+          <li class="pilar">
+            <div class="pilar-topo">
+              <span class="pilar-numero">3</span>
+              <h3 class="pilar-titulo">Entrada de Dólares</h3>
+            </div>
+            <div class="pilar-corpo">
+              <img
+                src="../assets/images/moeda-brasil.svg"
+                alt=""
+                class="pilar-icone"
+              />
+              <p>
+                Quando o Brasil exporta muito, entram dólares no país. Isso
+                ajuda a equilibrar a taxa de câmbio e fortalece nossas reservas
+                internacionais.
+              </p>
+            </div>
+          </li>
+          <li class="pilar">
+            <div class="pilar-topo">
+              <span class="pilar-numero">4</span>
+              <h3 class="pilar-titulo">Desenvolvimento e Tecnologia</h3>
+            </div>
+            <div class="pilar-corpo">
+              <img
+                src="../assets/images/engrenagem.svg"
+                alt=""
+                class="pilar-icone"
+              />
+              <p>
+                Importar máquinas modernas e insumos científicos permite que
+                hospitais, universidades e fábricas brasileiras evoluam.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-linha-cima"></div>
+      <div class="footer-container">
+        <div class="footer-marca">
+          <div class="footer-logo">
+            <a href="../home/index.html">
+              <img src="../../assets/images/logo-econex.svg" alt="ECONEX" />
+            </a>
+          </div>
+
+          <div class="footer-redes-sociais">
+            <h3>Redes Sociais</h3>
+
+            <div class="footer-icones">
+              <a href="#" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+
+              <a href="#" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+
+              <a href="#" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Plataforma</h3>
+
+          <a href="../home/index.html">Início</a>
+          <a href="../home/index.html#sobre">Sobre nós</a>
+          <a href="../home/index.html#planos">Planos</a>
+          <a href="../login/login.html">Login</a>
+          <a href="../cadastro/cadastro.html">Cadastro</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Conteúdos</h3>
+
+          <a href="../indicadores/indicadores.html">Indicadores</a>
+          <a href="../página finanças/finanças.html">Finanças públicas</a>
+          <a href="../Brasil/index.html">Brasil no Mundo</a>
+          <a href="../graficos/graficos.html">Gráficos</a>
+          <a href="../tradutor-economico/tradutor.html">Tradutor Econômico</a>
+          <a href="../página notícias/index.html">Notícias Econômicas</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Contato</h3>
+
+          <a href="#">Suporte</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Institucional</h3>
+
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Termos de Uso</a>
+        </div>
+      </div>
+
+      <div class="footer-inferior">
+        <div class="footer-linha"></div>
+
+        <p>&copy; 2026 ECONEX — Todos os direitos reservados</p>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/gh/thaynabds/accessability-widget@2.3.3/src/accessability-widget.js"></script>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../components/auth.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>

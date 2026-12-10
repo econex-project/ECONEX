@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gráficos e Simulador de Inflação | ECONEX</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="graficos.css" />
+
+    <!-- Biblioteca para criação dos gráficos -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- JavaScript da página -->
+    <script src="graficos.js" defer></script>
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="cabecalho">
+        <a href="#inicio" class="logo-link">
+          <img
+            src="../../assets/images/logo-econex.svg"
+            alt="Econex"
+            class="logo"
+          />
+        </a>
+
+        <nav class="menu-principal">
+          <ul>
+            <li><a href="../home/index.html">Início</a></li>
+            <li><a href="../home/index.html#sobre">Sobre nós</a></li>
+            <li><a href="../home/index.html#planos">Planos</a></li>
+          </ul>
+        </nav>
+
+        <!-- Ações para visitantes -->
+        <div class="acoes" id="acoes-visitante">
+          <a href="../login/login.html" class="acessar">Acessar</a>
+          <a href="../cadastro/cadastro.html" class="botao-cadastrar">
+            Cadastrar
+          </a>
+        </div>
+
+        <!-- Ação para usuários logados -->
+        <div class="acoes" id="acoes-usuario" style="display: none">
+          <button
+            type="button"
+            class="perfil-usuario"
+            id="botao-sair"
+            title="Sair da conta"
+          >
+            <i data-lucide="user-round"></i>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <!-- ================= APRESENTAÇÃO ================= -->
+        <section class="apresentacao-graficos" id="inicio">
+          <h1 class="titulo-secao">Gráficos + Simulador de Inflação</h1>
+          <p>
+            Cada gráfico abaixo traz a ficha técnica oficial (fonte, período,
+            unidade e metodologia) seguida imediatamente pelo
+            <span class="destaque">Bloco do Tradutor Econômico</span>, que
+            explica em linguagem simples como ler o gráfico.
+          </p>
+        </section>
+        <section class="graficos" aria-label="Gráficos econômicos">
+          <!-- ================= GRÁFICOS ================= -->
+
+          <article class="grafico" id="ipca">
+            <div class="grafico-card">
+              <header class="grafico-topo">
+                <img
+                  src="assets/icones/icone-ipca-carrinho 1.svg"
+                  alt="Carrinho de compras"
+                />
+                <h2>IPCA — Variação Mensal (%) e Acumulado em 12 Meses (%)</h2>
+              </header>
+
+              <figure class="grafico-area">
+                <div class="grafico-canvas">
+                  <canvas
+                    id="grafico-ipca"
+                    role="img"
+                    aria-label="Gráfico de barras com o IPCA mensal e linha com o acumulado em 12 meses"
+                  ></canvas>
+                </div>
+                <figcaption>
+                  O IPCA mede a variação de preços de uma cesta de consumo de
+                  famílias com rendimento de 1 a 40 salários mínimos em 16
+                  regiões metropolitanas do país.
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="tradutor">
+              <div class="tradutor-item">
+                <img
+                  src="assets/icones/icone-informacao 1.svg"
+                  alt="Informação"
+                />
+                <div>
+                  <h3>Como ler o gráfico do IPCA?</h3>
+                  <p>
+                    <strong>O que significam as barras e a linha?</strong> As
+                    barras mostram quanto os preços subiram (ou caíram, no caso
+                    de deflação) dentro de cada mês isolado. Já a linha
+                    acumulada soma os últimos 12 meses e serve para comparar com
+                    a meta de inflação definida pelo Conselho Monetário Nacional
+                    (3,00%, com tolerância até 4,50%).
+                  </p>
+                </div>
+              </div>
+
+              <div class="tradutor-item tradutor-alerta">
+                <img
+                  src="assets/icones/icone-alerta-inflacao 1.svg"
+                  alt="Alerta"
+                />
+                <div>
+                  <h3>Atenção: IPCA menor não significa preços caindo!</h3>
+                  <p>
+                    Um erro comum é achar que quando o IPCA cai de 0,50% para
+                    0,20%, o supermercado ficou mais barato. Na verdade,
+                    significa que os preços continuam subindo, porém em um ritmo
+                    mais lento. Seu salário precisa ser reajustado pelo menos
+                    pelo IPCA acumulado para não perder poder de compra.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- SELIC -->
+          <article class="grafico" id="selic">
+            <div class="grafico-card">
+              <header class="grafico-topo">
+                <img
+                  src="assets/icones/icone-selic-banco-central 1.svg"
+                  alt="Banco Central"
+                />
+                <h2>Evolução da Meta da Taxa Selic (% ao ano)</h2>
+              </header>
+
+              <figure class="grafico-area">
+                <div class="grafico-canvas">
+                  <canvas
+                    id="grafico-selic"
+                    role="img"
+                    aria-label="Gráfico em degraus com a evolução da meta da taxa Selic ao ano"
+                  ></canvas>
+                </div>
+                <figcaption>
+                  Nota Metodológica: Taxa básica de juros da economia
+                  brasileira, definida pelo Comitê de Política Monetária (Copom)
+                  como principal instrumento de controle da inflação.
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="tradutor">
+              <div class="tradutor-item">
+                <img
+                  src="assets/icones/icone-informacao 1.svg"
+                  alt="Informação"
+                />
+                <div>
+                  <h3>Como ler o gráfico da Selic?</h3>
+                  <p>
+                    <strong>Por que a escada sobe e desce?</strong> A Selic
+                    funciona como o "freio e o acelerador" da economia. Quando a
+                    inflação ameaça sair do controle, o Copom sobe os degraus da
+                    Selic para desestimular o consumo financiado. Quando os
+                    preços estabilizam, os juros voltam a cair para estimular
+                    investimentos e empregos.
+                  </p>
+                </div>
+              </div>
+
+              <div class="tradutor-item">
+                <img
+                  src="assets/icones/icone-analise-crescimento 1.svg"
+                  alt="Análise de Crescimento"
+                />
+                <div>
+                  <h3>O que observar na prática?</h3>
+                  <p>
+                    Patamares acima de 10% ao ano representam uma política
+                    monetária contracionista (juros altos). Para o consumidor,
+                    parcelamentos ficam mais pesados; para o poupador, a renda
+                    fixa oferece retornos reais acima da inflação.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PIB -->
+          <article class="grafico" id="pib">
+            <div class="grafico-card">
+              <header class="grafico-topo">
+                <img
+                  src="assets/icones/icone-pib-crescimento 1.svg"
+                  alt="Crescimento do PIB"
+                />
+                <h2>
+                  Crescimento Trimestral do PIB (% frente ao trimestre anterior)
+                </h2>
+              </header>
+
+              <figure class="grafico-area">
+                <div class="grafico-canvas">
+                  <canvas
+                    id="grafico-pib"
+                    role="img"
+                    aria-label="Gráfico de barras com o crescimento trimestral do PIB em relação ao trimestre anterior"
+                  ></canvas>
+                </div>
+                <figcaption>
+                  Nota Metodológica: Variação em volume do Produto Interno Bruto
+                  (Agropecuária, Indústria e Serviços) descontando efeitos
+                  sazonais típicos de cada época do ano.
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="tradutor">
+              <div class="tradutor-item">
+                <img
+                  src="assets/icones/icone-informacao 1.svg"
+                  alt="Informação"
+                />
+                <div>
+                  <h3>Crescimento vs. Retração do PIB</h3>
+                  <p>
+                    <strong>Acima ou abaixo da linha zero:</strong> barras acima
+                    de 0% indicam expansão da produção de bens e serviços no
+                    país. Se o gráfico registrar dois trimestres seguidos abaixo
+                    de zero (retração), os economistas chamam esse fenômeno de
+                    recessão técnica.
+                  </p>
+                </div>
+              </div>
+
+              <div class="tradutor-item">
+                <img
+                  src="assets/icones/icone-calendario-sazonalidade 1.svg"
+                  alt="Calendário Sazonalidade"
+                />
+                <div>
+                  <h3>O que significa "com ajuste sazonal"?</h3>
+                  <p>
+                    Significa que o IBGE removeu distorções do calendário (como
+                    o Natal no 4º trimestre ou a safra de soja no 1º trimestre)
+                    para permitir uma comparação justa entre um trimestre e o
+                    anterior.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- DÓLAR -->
+          <article class="grafico" id="dolar">
+            <div class="grafico-card">
+              <header class="grafico-topo">
+                <img src="assets/icones/icone-dolar-moeda 1.svg" alt="Dólar" />
+                <h2>Cotação Média Mensal do Dólar Comercial (R$ / US$)</h2>
+              </header>
+
+              <figure class="grafico-area">
+                <div class="grafico-canvas">
+                  <canvas
+                    id="grafico-dolar"
+                    role="img"
+                    aria-label="Gráfico de linha com a cotação média mensal do dólar comercial em reais"
+                  ></canvas>
+                </div>
+                <figcaption>
+                  Nota Metodológica: Média mensal da taxa de câmbio de
+                  referência PTAX calculada pelo Banco Central a partir das
+                  operações no mercado interbancário.
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="tradutor">
+              <div class="tradutor-item">
+                <img
+                  src="assets/icones/icone-informacao 1.svg"
+                  alt="Informação"
+                />
+                <div>
+                  <h3>Como ler a oscilação do Dólar?</h3>
+                  <p>
+                    <strong>O que faz o dólar subir ou cair?</strong> O aumento
+                    do dólar indica maior custo para importar produtos e
+                    serviços (como eletrônicos e combustíveis). Já a queda tende
+                    a baratear importações, ajudando a conter a inflação.
+                  </p>
+                </div>
+              </div>
+
+              <div class="tradutor-item">
+                <img
+                  src="assets/icones/icone-moedas-impacto-cambial 1.svg"
+                  alt="Impacto Cambial"
+                />
+                <div>
+                  <h3>Por que o dólar varia tanto?</h3>
+                  <p>
+                    A cotação é influenciada por fatores como juros no Brasil e
+                    no exterior, risco fiscal, fluxo de investimentos, cenário
+                    político e indicadores da economia global.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="simulador" id="simulador">
+          <h2 class="titulo-simulador">Simulador de Inflação</h2>
+          <p>
+            Compare o que acontece com o seu dinheiro se ele ficar parado na
+            conta corrente versus aplicado em um investimento protegido da
+            inflação.
+          </p>
+
+          <div class="simulador-caixa">
+            <form
+              class="simulador-controles"
+              aria-label="Controles do simulador"
+            >
+              <div class="controle">
+                <label for="valor">Valor que você tem hoje</label>
+                <output id="valor-saida" for="valor">R$ 500</output>
+                <input
+                  type="range"
+                  id="valor"
+                  min="500"
+                  max="100000"
+                  step="500"
+                  value="500"
+                />
+                <div class="controle-limites">
+                  <span>R$ 500</span><span>R$ 100.000</span>
+                </div>
+              </div>
+
+              <div class="controle">
+                <label for="anos">Tempo (anos)</label>
+                <output id="anos-saida" for="anos">1 ano</output>
+                <input
+                  type="range"
+                  id="anos"
+                  min="1"
+                  max="20"
+                  step="1"
+                  value="1"
+                />
+                <div class="controle-limites">
+                  <span>1 ano</span><span>20 anos</span>
+                </div>
+              </div>
+
+              <fieldset class="cenarios">
+                <legend>Cenário de Inflação Anual (IPCA)</legend>
+
+                <label class="cenario">
+                  <input type="radio" name="cenario" value="3" />
+                  <span>Meta BC<br />3,0% a.a.</span>
+                </label>
+
+                <label class="cenario">
+                  <input
+                    type="radio"
+                    name="cenario"
+                    value="4.58"
+                    id="cenario-atual"
+                    checked
+                  />
+                  <span id="cenario-atual-texto">Atual<br />4,58% a.a.</span>
+                </label>
+
+                <label class="cenario">
+                  <input type="radio" name="cenario" value="8.5" />
+                  <span>Alta<br />8,5% a.a.</span>
+                </label>
+              </fieldset>
+            </form>
+
+            <div class="simulador-resultados" aria-live="polite">
+              <div class="resultado-cards">
+                <div class="resultado resultado-parado">
+                  <span class="resultado-selo">Parado na Conta</span>
+                  <p>
+                    Poder de compra real após <span id="res-anos">1 ano</span>
+                  </p>
+                  <strong id="res-parado">R$ 0</strong>
+                  <p>
+                    Perda real de <span id="res-perda">R$ 0</span> no poder de
+                    compra
+                  </p>
+                </div>
+
+                <div class="resultado resultado-protegido">
+                  <span class="resultado-selo">Protegido (Selic / IPCA+)</span>
+                  <p>
+                    Poder de compra real após <span id="res-anos-2">1 ano</span>
+                  </p>
+                  <strong id="res-protegido">R$ 0</strong>
+                  <p>
+                    +<span id="res-ganho">R$ 0</span> a mais do que deixar
+                    parado
+                  </p>
+                </div>
+              </div>
+
+              <div class="comparacao">
+                <h3>Comparação Visual do Poder de Compra</h3>
+
+                <div class="barra-bloco">
+                  <div class="barra-texto">
+                    <span>Dinheiro Parado (corroído pela inflação)</span>
+                    <span id="pct-parado">0% do poder original</span>
+                  </div>
+                  <div class="barra" aria-hidden="true">
+                    <div
+                      class="barra-preenchida barra-parada"
+                      id="barra-parado"
+                    ></div>
+                  </div>
+                </div>
+
+                <div class="barra-bloco">
+                  <div class="barra-texto">
+                    <span>
+                      Investido com Juros Reais (Selic
+                      <span id="selic-atual">13,75</span>% a.a.)
+                    </span>
+                    <span id="pct-protegido">0% do poder original</span>
+                  </div>
+                  <div class="barra" aria-hidden="true">
+                    <div
+                      class="barra-preenchida barra-protegida"
+                      id="barra-protegido"
+                    ></div>
+                  </div>
+                </div>
+
+                <p class="comparacao-legenda">
+                  A linha marca 100% do poder de compra original. Barra cheia:
+                  200% ou mais.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <p class="simulador-aviso">
+            Simulação educativa: não considera impostos, taxas nem risco e não é
+            recomendação de investimento.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-linha-cima"></div>
+      <div class="footer-container">
+        <div class="footer-marca">
+          <div class="footer-logo">
+            <a href="../home/index.html">
+              <img src="../../assets/images/logo-econex.svg" alt="ECONEX" />
+            </a>
+          </div>
+
+          <div class="footer-redes-sociais">
+            <h3>Redes Sociais</h3>
+
+            <div class="footer-icones">
+              <a href="#" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+
+              <a href="#" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+
+              <a href="#" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Plataforma</h3>
+
+          <a href="../home/index.html">Início</a>
+          <a href="../home/index.html#sobre">Sobre nós</a>
+          <a href="../home/index.html#planos">Planos</a>
+          <a href="../login/login.html">Login</a>
+          <a href="../cadastro/cadastro.html">Cadastro</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Conteúdos</h3>
+
+          <a href="../indicadores/indicadores.html">Indicadores</a>
+          <a href="../página finanças/finanças.html">Finanças públicas</a>
+          <a href="../Brasil/index.html">Brasil no Mundo</a>
+          <a href="../graficos/graficos.html">Gráficos</a>
+          <a href="../tradutor-economico/tradutor.html">Tradutor Econômico</a>
+          <a href="../página notícias/index.html">Notícias Econômicas</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Contato</h3>
+
+          <a href="#">Suporte</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Institucional</h3>
+
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Termos de Uso</a>
+        </div>
+      </div>
+
+      <div class="footer-inferior">
+        <div class="footer-linha"></div>
+
+        <p>&copy; 2026 ECONEX — Todos os direitos reservados</p>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/gh/thaynabds/accessability-widget@2.3.3/src/accessability-widget.js"></script>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../components/auth.js"></script>
+  </body>
+</html>

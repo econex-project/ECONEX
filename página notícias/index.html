@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notícias Econômicas</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <a href="#inicio" class="logo-link">
+        <img
+          src="../../assets/images/logo-econex.svg"
+          alt="Econex"
+          class="logo"
+        />
+      </a>
+
+      <nav class="menu-principal">
+        <ul>
+          <li><a href="../home/index.html">Início</a></li>
+          <li><a href="../home/index.html#sobre">Sobre nós</a></li>
+          <li><a href="../home/index.html#planos">Planos</a></li>
+        </ul>
+      </nav>
+
+      <!-- Ações para visitantes -->
+      <div class="acoes" id="acoes-visitante">
+        <a href="../login/login.html" class="acessar">Acessar</a>
+        <a href="../cadastro/cadastro.html" class="botao-cadastrar">
+          Cadastrar
+        </a>
+      </div>
+
+      <!-- Ação para usuários logados -->
+      <div class="acoes" id="acoes-usuario" style="display: none">
+        <button
+          type="button"
+          class="perfil-usuario"
+          id="botao-sair"
+          title="Sair da conta"
+        >
+          <i data-lucide="user-round"></i>
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="page-intro">
+        <h1>Notícias Econômicas</h1>
+        <p>
+          Acompanhe os principais fatos econômicos do Brasil e do mundo.
+          Seguindo nosso princípio de imparcialidade, cada notícia separa
+          claramente os fatos verificados, o contexto histórico e os possíveis
+          impactos para a população.
+        </p>
+      </section>
+
+      <section class="news-grid">
+        <article class="news-card">
+          <div>
+            <h2>
+              Copom destaca resiliência do consumo interno e reforça vigilância
+              sobre expectativas de inflação
+            </h2>
+
+            <p class="news-block">
+              <strong>Fato verificado:</strong> Na ata da última reunião, o
+              Comitê de Política Monetária apontou que o mercado de trabalho
+              aquecido sustenta a demanda por serviços, exigindo cautela na
+              condução dos juros.
+            </p>
+
+            <p class="news-block">
+              <strong>Contextualização:</strong> Após um ciclo de ajustes
+              monetários, o Banco Central busca garantir que a inflação convirja
+              para o centro da meta de 3,00%. A ata é o documento técnico que
+              detalha os argumentos discutidos pelos diretores antes da votação.
+            </p>
+
+            <div class="impact-box">
+              <h3>Possíveis impactos para o Brasil e a população</h3>
+              <p>
+                Para a população, a manutenção de juros em patamar elevado
+                significa que o crédito bancário (empréstimos pessoais e
+                financiamentos) continua exigindo planejamento cuidadoso,
+                enquanto aplicações conservadoras seguem atrativas.
+              </p>
+            </div>
+          </div>
+
+          <span class="news-source"
+            >Fonte: Banco Central do Brasil / Ata do Copom</span
+          >
+        </article>
+
+        <article class="news-card">
+          <div>
+            <h2>
+              Balança comercial brasileira registra novo superávit impulsionado
+              por embarques de petróleo e agro
+            </h2>
+
+            <p class="news-block">
+              <strong>Fato verificado:</strong> As exportações superaram as
+              importações no acumulado do mês, consolidando o desempenho
+              positivo do setor externo brasileiro em 2026.
+            </p>
+
+            <p class="news-block">
+              <strong>Contextualização:</strong> O superávit comercial ocorre
+              quando o valor vendido ao exterior supera o valor comprado. Esse
+              saldo ajuda a equilibrar as contas externas do país e fortalece as
+              reservas internacionais.
+            </p>
+
+            <div class="impact-box">
+              <h3>Possíveis impactos para o Brasil e a população</h3>
+              <p>
+                A entrada contínua de dólares provenientes das exportações ajuda
+                a amortecer pressões de alta no câmbio e sustenta empregos nas
+                cadeias logísticas, portuárias e agroindustriais.
+              </p>
+            </div>
+          </div>
+
+          <span class="news-source"
+            >Fonte: Secex / Ministério do Desenvolvimento (MDIC)</span
+          >
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-linha-cima"></div>
+      <div class="footer-container">
+        <div class="footer-marca">
+          <div class="footer-logo">
+            <a href="../home/index.html">
+              <img src="../../assets/images/logo-econex.svg" alt="ECONEX" />
+            </a>
+          </div>
+
+          <div class="footer-redes-sociais">
+            <h3>Redes Sociais</h3>
+
+            <div class="footer-icones">
+              <a href="#" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+
+              <a href="#" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+
+              <a href="#" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Plataforma</h3>
+
+          <a href="../home/index.html">Início</a>
+          <a href="../home/index.html#sobre">Sobre nós</a>
+          <a href="../home/index.html#planos">Planos</a>
+          <a href="../login/login.html">Login</a>
+          <a href="../cadastro/cadastro.html">Cadastro</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Conteúdos</h3>
+
+          <a href="../indicadores/indicadores.html">Indicadores</a>
+          <a href="../página finanças/finanças.html">Finanças públicas</a>
+          <a href="../Brasil/index.html">Brasil no Mundo</a>
+          <a href="../graficos/graficos.html">Gráficos</a>
+          <a href="../tradutor-economico/tradutor.html">Tradutor Econômico</a>
+          <a href="../página notícias/index.html">Notícias Econômicas</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Contato</h3>
+
+          <a href="#">Suporte</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Institucional</h3>
+
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Termos de Uso</a>
+        </div>
+      </div>
+
+      <div class="footer-inferior">
+        <div class="footer-linha"></div>
+
+        <p>&copy; 2026 ECONEX — Todos os direitos reservados</p>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/gh/thaynabds/accessability-widget@2.3.3/src/accessability-widget.js"></script>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../components/auth.js"></script>
+  </body>
+</html>
