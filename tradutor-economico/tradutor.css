@@ -124,10 +124,11 @@
   position: relative;
   align-items: center;
   justify-content: center;
+  gap: 8px;
   width: 300px;
   height: 60px;
   box-sizing: border-box;
-  padding: 10px;
+  padding: 8px 14px;
   color: var(--azul-escuro);
   font-family: var(--fonte-principal);
   font-size: 17px;
@@ -156,12 +157,9 @@
 }
 
 .nav-tradutor-lista a img {
-  position: absolute;
-  left: 12px;
-
-  width: 80px;
-  height: 80px;
-
+  position: static;
+  width: 42px;
+  height: 42px;
   object-fit: contain;
   flex-shrink: 0;
 }
@@ -938,12 +936,19 @@
 
 /* TÓPICO 3 - VIDA REAL */
 #comercio-exterior .icone-vida-real {
-  width: 110px;
-  height: 110px;
+  width: 80px;
+  height: 80px;
   object-fit: contain;
   flex-shrink: 0;
 }
 
+/* AJUSTE - ÍCONE VIDA REAL COMÉRCIO EXTERIOR */
+.card-vida-real img.icone-vida-real[src*="topico 3 COMERCIO.svg"] {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
 /* ==========================================
    SEÇÃO 06 - PARCERIAS COMERCIAIS
    AJUSTE INDIVIDUAL DOS ÍCONES
@@ -974,15 +979,6 @@
 }
 /* SEÇÃO 06 - AJUSTE DE POSIÇÃO DOS ÍCONES DO TÓPICO 3 */
 
-/* Imagem de cima: sobe um pouco */
-#parcerias .conteudo-vida-real > div > img:first-child {
-  transform: translateY(-40px);
-}
-
-/* Imagem de baixo: desce um pouco */
-#parcerias .conteudo-vida-real > div > img:last-child {
-  transform: translateY(40px);
-}
 /* SEÇÃO 06 - AUMENTAR ÍCONE DO BANNER */
 #parcerias .banner-cotidiano .icone-lampada {
   width: 200px;
@@ -1944,4 +1940,29 @@ body {
 
 img {
   max-width: 100%;
+}
+
+/* TÓPICO 3 - PRINCIPAIS PARCEIROS COMERCIAIS */
+
+/* AJUSTE DOS DOIS ÍCONES - PARCERIAS COMERCIAIS */
+
+#parcerias .icones-parcerias {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  height: auto;
+  align-self: flex-start;
+  flex-shrink: 0;
+  margin-top: 0;
+}
+
+#parcerias .icones-parcerias .icone-vida-real {
+  width: 74px !important;
+  height: 74px !important;
+  object-fit: contain;
+  display: block;
+  margin: 0;
+  transform: none;
 }
