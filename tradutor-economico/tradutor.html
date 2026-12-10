@@ -22,17 +22,30 @@
 
       <nav class="menu-principal">
         <ul>
-          <li><a href="#inicio">Início</a></li>
-          <li><a href="#sobre">Sobre nós</a></li>
-          <li><a href="#planos">Planos</a></li>
+          <li><a href="../home/index.html">Início</a></li>
+          <li><a href="../home/index.html#sobre">Sobre nós</a></li>
+          <li><a href="../home/index.html#planos">Planos</a></li>
         </ul>
       </nav>
 
-      <div class="acoes">
+      <!-- Ações para visitantes -->
+      <div class="acoes" id="acoes-visitante">
         <a href="../login/login.html" class="acessar">Acessar</a>
-        <a href="../cadastro/cadastro.html" class="botao-cadastrar"
-          >Cadastrar</a
+        <a href="../cadastro/cadastro.html" class="botao-cadastrar">
+          Cadastrar
+        </a>
+      </div>
+
+      <!-- Ação para usuários logados -->
+      <div class="acoes" id="acoes-usuario" style="display: none">
+        <button
+          type="button"
+          class="perfil-usuario"
+          id="botao-sair"
+          title="Sair da conta"
         >
+          <i data-lucide="user-round"></i>
+        </button>
       </div>
     </header>
 
@@ -3295,7 +3308,9 @@
       <div class="footer-container">
         <div class="footer-marca">
           <div class="footer-logo">
-            <img src="../../assets/images/logo-econex.svg" alt="ECONEX" />
+            <a href="../home/index.html">
+              <img src="../../assets/images/logo-econex.svg" alt="ECONEX" />
+            </a>
           </div>
 
           <div class="footer-redes-sociais">
@@ -3320,22 +3335,22 @@
         <div class="footer-coluna">
           <h3>Plataforma</h3>
 
-          <a href="#">Início</a>
-          <a href="#">Sobre nós</a>
-          <a href="#">Planos</a>
-          <a href="../../login/login.html">Login</a>
-          <a href="../../cadastro/cadastro.html">Cadastro</a>
+          <a href="../home/index.html">Início</a>
+          <a href="../home/index.html#sobre">Sobre nós</a>
+          <a href="../home/index.html#planos">Planos</a>
+          <a href="../login/login.html">Login</a>
+          <a href="../cadastro/cadastro.html">Cadastro</a>
         </div>
 
         <div class="footer-coluna">
           <h3>Conteúdos</h3>
 
-          <a href="#">Indicadores</a>
-          <a href="#">Finanças públicas</a>
-          <a href="#">Brasil no Mundo</a>
-          <a href="#">Gráficos</a>
-          <a href="#">Tradutor Econômico</a>
-          <a href="#">Notícias Econômicas</a>
+          <a href="../indicadores/indicadores.html">Indicadores</a>
+          <a href="../página finanças/finanças.html">Finanças públicas</a>
+          <a href="../Brasil/index.html">Brasil no Mundo</a>
+          <a href="../graficos/graficos.html">Gráficos</a>
+          <a href="../tradutor-economico/tradutor.html">Tradutor Econômico</a>
+          <a href="../página notícias/index.html">Notícias Econômicas</a>
         </div>
 
         <div class="footer-coluna">
@@ -3358,12 +3373,14 @@
         <p>&copy; 2026 ECONEX — Todos os direitos reservados</p>
       </div>
     </footer>
-
+    <script src="https://cdn.jsdelivr.net/gh/thaynabds/accessability-widget@2.3.3/src/accessability-widget.js"></script>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
     <script>
       lucide.createIcons();
     </script>
-
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../components/auth.js"></script>
     <script src="tradutor.js"></script>
   </body>
 </html>

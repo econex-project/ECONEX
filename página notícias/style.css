@@ -7,17 +7,17 @@
   box-sizing: border-box;
 }
 
-body{
-color: var(--azul-escuro);
+body {
+  color: var(--azul-escuro);
 }
 
-.container{
+.container {
   max-width: 1400px;
   margin: 0 auto;
   padding: 0 40px;
 }
 .page-intro h1 {
-  display: inline-block; 
+  display: inline-block;
   color: var(--azul-escuro);
   font-size: 2rem;
   font-weight: 700;
@@ -44,7 +44,7 @@ color: var(--azul-escuro);
 /* GRADE DE NOTÍCIAS */
 .news-grid {
   display: grid;
-  grid-template-columns:1fr;
+  grid-template-columns: 1fr;
   gap: 32px;
   padding: 32px 0 56px;
   width: 100%;
@@ -58,7 +58,9 @@ color: var(--azul-escuro);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .news-card:hover {
@@ -289,4 +291,62 @@ color: var(--azul-escuro);
   color: var(--azul-escuro);
   font-size: 13px;
   font-weight: 500;
+}
+
+/* ECONEX - Ajustes ampliados de tipografia da página Notícias Econômicas
+   Cole este bloco AO FINAL do arquivo CSS original.
+   Somente tamanhos de texto; não altera layout, cores ou responsividade. */
+
+/* Texto padrão */
+body {
+  font-size: 19px;
+}
+
+/* Cabeçalho */
+.menu-principal ul {
+  font-size: 27px;
+}
+.acessar,
+.botao-cadastrar {
+  font-size: 20px;
+}
+
+/* Apresentação da página */
+.page-intro h1 {
+  font-size: 46px;
+}
+.page-intro p {
+  font-size: 21px;
+}
+
+/* Cards de notícias */
+.news-card h2 {
+  font-size: 26px;
+}
+.news-block {
+  font-size: 17px;
+}
+.impact-box h3 {
+  font-size: 18px;
+}
+.impact-box p {
+  font-size: 17px;
+}
+.news-source {
+  font-size: 16px;
+}
+
+/* Rodapé */
+.footer-coluna h3,
+.footer-redes-sociais h3 {
+  font-size: 21px;
+}
+.footer-coluna a {
+  font-size: 19px;
+}
+.footer-icones a {
+  font-size: 28px;
+}
+.footer-inferior p {
+  font-size: 17px;
 }
