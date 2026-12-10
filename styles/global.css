@@ -1,0 +1,31 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  border: 0px;
+  box-sizing: border-box;
+}
+
+:root {
+  --aqua: #15b4bd;
+  --azul: #1764d9;
+  --azul-escuro: #2a5494;
+  --branco: #fcfcfc;
+  --laranja: #ff7f3e;
+  --card-turquesa: #b7e6e6;
+  --card-salmao: #fcd5c0;
+  --card-azul: #b9c8ee;
+  --margem: max(48px, calc((100% - 1280px) / 2));
+
+  /* tamanhos de letra */
+  --fonte-texto: 20px;
+  --fonte-pequena: 20px;
+  --fonte-titulo-secao: 40px;
+  --fonte-titulo-Principal: 44px;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  background-color: var(--branco);
+  font-size: var(--fonte-texto);
+  line-height: 1.6;
+}

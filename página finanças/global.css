@@ -1,0 +1,18 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  border: 0px;
+  box-sizing: border-box;
+  font-family: "manrope";
+}
+
+:root {
+  --aqua: #15b4bd;
+  --azul: #1764d9;
+  --azul-escuro: #2a5494;
+  --branco: #fcfcfc;
+  --laranja: #ff7f3e;
+  --card-turquesa: #b7e6e6;
+  --card-salmao: #fcd5c0;
+  --card-azul: #b9c8ee;
+}

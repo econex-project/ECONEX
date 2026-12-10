@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Finanças Públicas</title>
+    <link rel="stylesheet" href="finanças.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <a href="#inicio" class="logo-link">
+        <img
+          src="../../assets/images/logo-econex.svg"
+          alt="Econex"
+          class="logo"
+        />
+      </a>
+
+      <nav class="menu-principal">
+        <ul>
+          <li><a href="../home/index.html">Início</a></li>
+          <li><a href="../home/index.html#sobre">Sobre nós</a></li>
+          <li><a href="../home/index.html#planos">Planos</a></li>
+        </ul>
+      </nav>
+
+      <!-- Ações para visitantes -->
+      <div class="acoes" id="acoes-visitante">
+        <a href="../login/login.html" class="acessar">Acessar</a>
+        <a href="../cadastro/cadastro.html" class="botao-cadastrar">
+          Cadastrar
+        </a>
+      </div>
+
+      <!-- Ação para usuários logados -->
+      <div class="acoes" id="acoes-usuario" style="display: none">
+        <button
+          type="button"
+          class="perfil-usuario"
+          id="botao-sair"
+          title="Sair da conta"
+        >
+          <i data-lucide="user-round"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <main>
+        <!-- Seção Hero (Topo) -->
+        <section class="secao-hero" id="inicio">
+          <div class="inicio">
+            <h1 class="titulo-secao">Finanças Públicas</h1>
+            <h3 class="texto-principal">
+              Entenda como o Governo arrecada, organiza e utiliza o dinheiro
+              público para manter serviços e investimentos.
+            </h3>
+          </div>
+
+          <img
+            src="assets/icones/img/imagem-principal.svg"
+            alt="Imagem principal"
+            class="imagem-principal"
+          />
+        </section>
+
+        <!-- Seção 1: O Ciclo (Horizontal com pílula no topo) -->
+        <section class="secao-ciclo">
+          <h2 class="titulo-pilula">O Ciclo das Contas Públicas no Brasil</h2>
+
+          <div class="grade-passos">
+            <!-- Passo 1 -->
+            <div class="passo">
+              <div class="cabecalho-passo">
+                <span class="numero">1</span>
+                <h3>Arrecadação (Receitas)</h3>
+              </div>
+              <div class="conteudo-passo">
+                <img
+                  src="assets/icones/img/icone-moedas.svg"
+                  alt="Arrecadação"
+                />
+                <p>
+                  O governo arrecada recursos principalmente por meio de
+                  impostos, taxas e contribuições pagos pelos cidadãos e
+                  empresas.
+                </p>
+              </div>
+            </div>
+
+            <span class="seta">→</span>
+
+            <!-- Passo 2 -->
+            <div class="passo">
+              <div class="cabecalho-passo">
+                <span class="numero">2</span>
+                <h3>Orçamento Público</h3>
+              </div>
+              <div class="conteudo-passo">
+                <img
+                  src="assets/icones/img/icone-lista.svg"
+                  alt="Orçamento Público"
+                />
+                <p>
+                  Com o dinheiro disponível, o governo planeja e decide onde
+                  aplicar os recursos em áreas como saúde, educação e
+                  infraestrutura.
+                </p>
+              </div>
+            </div>
+
+            <span class="seta">→</span>
+
+            <!-- Passo 3 -->
+            <div class="passo">
+              <div class="cabecalho-passo">
+                <span class="numero">3</span>
+                <h3>Resultado Primário</h3>
+              </div>
+              <div class="conteudo-passo">
+                <img
+                  src="assets/icones/img/icone-grafico-seta.svg"
+                  alt="Resultado Primário"
+                />
+                <p>
+                  Compara-se o que o governo arrecadou e o que gastou. Se sobrar
+                  dinheiro, há superávit; se faltar, déficit.
+                </p>
+              </div>
+            </div>
+
+            <span class="seta">→</span>
+
+            <!-- Passo 4 -->
+            <div class="passo">
+              <div class="cabecalho-passo">
+                <span class="numero">4</span>
+                <h3>Dívida e Juros</h3>
+              </div>
+              <div class="conteudo-passo">
+                <img
+                  src="assets/icones/img/icone-banco.svg"
+                  alt="Dívida e Juros"
+                />
+                <p>
+                  Quando há déficit, o governo precisa emitir títulos públicos
+                  para financiar os gastos, gerando pagamento de juros.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Seção 2: Conceitos Detalhados + Fluxo Lateral -->
+        <!-- Seção 2: Grade 2x2 dos Conceitos -->
+        <section class="secao-conceitos">
+          <!-- Card 1: Contas Públicas -->
+          <article class="card-conceito">
+            <div class="card-topo">
+              <div class="icone-circulo">
+                <img src="assets/icones/img/papel.svg" alt="Contas Públicas" />
+              </div>
+              <div class="card-textos">
+                <h3>Contas Públicas</h3>
+                <p>
+                  <strong>Definição e Funcionamento:</strong> É o registro
+                  completo de tudo o que entra (receitas) e tudo o que sai
+                  (despesas) dos cofres da União, dos Estados e dos Municípios.
+                  No Brasil, grande parte das despesas federais é obrigatória
+                  por lei (como aposentadorias do INSS e pisos constitucionais
+                  de saúde e educação).
+                </p>
+                <p>
+                  <strong>Finalidade e Contexto Brasileiro:</strong> Garantir
+                  transparência fiscal e planejamento para que o Estado funcione
+                  sem interrupções. O Arcabouço Fiscal define regras para que os
+                  gastos cresçam dentro da capacidade de arrecadação do país.
+                </p>
+              </div>
+            </div>
+
+            <div class="card-destaque">
+              <img
+                src="assets/icones/img/icone-grupo-pessoas.svg"
+                alt="População"
+              />
+              <div>
+                <h4>Relação com a população e serviços</h4>
+                <p>
+                  Contas públicas organizadas garantem recursos previsíveis para
+                  o SUS, escolas públicas, merenda escolar, segurança e
+                  manutenção de rodovias, sem necessidade de aumentos
+                  emergenciais de impostos.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Déficit Público -->
+          <article class="card-conceito">
+            <div class="card-topo">
+              <div class="icone-circulo">
+                <img
+                  src="assets/icones/img/declinio.svg"
+                  alt="Déficit Público"
+                />
+              </div>
+              <div class="card-textos">
+                <h3>Déficit Público</h3>
+                <p>
+                  <strong>Definição e Funcionamento:</strong> Ocorre quando o
+                  governo gasta mais do que arrecada em um determinado período.
+                  Divide-se em Déficit Primário (gastos maiores que receitas
+                  antes de pagar juros) e Déficit Nominal (inclui a conta dos
+                  juros da dívida).
+                </p>
+                <p>
+                  <strong>Finalidade e Contexto Brasileiro:</strong> Em momentos
+                  de crise severa (como a pandemia em 2020), déficits
+                  temporários ajudam a socorrer famílias e empresas. Porém,
+                  déficits persistentes ano após ano aumentam o endividamento e
+                  geram desconfiança econômica.
+                </p>
+              </div>
+            </div>
+
+            <div class="card-destaque">
+              <img src="assets/icones/img/exclamacao.svg" alt="Alerta" />
+              <div>
+                <h4>Relação com a população e economia</h4>
+                <p>
+                  Quando o mercado percebe que o governo gasta muito além do que
+                  arrecada, os juros sobem para compensar o risco. Isso encarece
+                  o crédito para o cidadão e pode pressionar o dólar e a
+                  inflação.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Superávit Público -->
+          <article class="card-conceito">
+            <div class="card-topo">
+              <div class="icone-circulo">
+                <img
+                  src="assets/icones/img/superacao-grafico.svg"
+                  alt="Superávit Público"
+                />
+              </div>
+              <div class="card-textos">
+                <h3>Superávit Público</h3>
+                <p>
+                  <strong>Definição e Funcionamento:</strong> É o oposto do
+                  déficit: acontece quando a arrecadação do governo supera suas
+                  despesas no período analisado. Essa "sobra" de caixa é
+                  utilizada principalmente para abater parte da dívida pública
+                  ou formar reservas.
+                </p>
+                <p>
+                  <strong>Finalidade e Contexto Brasileiro:</strong> Demonstrar
+                  solvência (capacidade de pagar compromissos) e estabilizar a
+                  trajetória da dívida em relação ao PIB. O Brasil busca
+                  equilibrar suas contas para voltar a registrar superávits
+                  primários consistentes.
+                </p>
+              </div>
+            </div>
+
+            <div class="card-destaque">
+              <img src="assets/icones/img/estrela.svg" alt="Estrela" />
+              <div>
+                <h4>Relação com a população e economia</h4>
+                <p>
+                  Com superávit, o país ganha credibilidade, atrai investimentos
+                  produtivos que geram empregos e abre espaço para taxas de
+                  juros menores no futuro, beneficiando empresas e consumidores.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Dívida Pública -->
+          <article class="card-conceito">
+            <div class="card-topo">
+              <div class="icone-circulo">
+                <img
+                  src="assets/icones/img/saco-dinheiro.svg"
+                  alt="Dívida Pública"
+                />
+              </div>
+              <div class="card-textos">
+                <h3>Dívida Pública</h3>
+                <p>
+                  <strong>Definição e Funcionamento:</strong> É o estoque
+                  acumulado de empréstimos que o governo pegou ao longo do tempo
+                  para cobrir déficits ou financiar investimentos. O governo
+                  pega dinheiro emprestado vendendo títulos públicos para
+                  bancos, fundos de pensão, investidores estrangeiros e cidadãos
+                  comuns.
+                </p>
+                <p>
+                  <strong>Contexto Brasileiro:</strong> A Dívida Bruta do
+                  Governo Geral (DBGG) gira em torno de 76% a 78% do PIB
+                  brasileiro, sendo a maior parte em moeda nacional (Real), o
+                  que reduz riscos cambiais.
+                </p>
+              </div>
+            </div>
+
+            <div class="card-destaque">
+              <img src="assets/icones/img/pequeno-grafico.svg" alt="Gráfico" />
+              <div>
+                <h4>Relação com a população e economia</h4>
+                <p>
+                  Se a dívida cresce rápido demais, uma fatia maior do orçamento
+                  vai para pagar juros aos credores em vez de ir para
+                  investimentos públicos. Por outro lado, os títulos da dívida
+                  permitem que qualquer brasileiro invista com segurança no
+                  Tesouro Direto.
+                </p>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </main>
+    <footer class="footer">
+      <div class="footer-linha-cima"></div>
+      <div class="footer-container">
+        <div class="footer-marca">
+          <div class="footer-logo">
+            <a href="../home/index.html">
+              <img src="../../assets/images/logo-econex.svg" alt="ECONEX" />
+            </a>
+          </div>
+
+          <div class="footer-redes-sociais">
+            <h3>Redes Sociais</h3>
+
+            <div class="footer-icones">
+              <a href="#" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+
+              <a href="#" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+
+              <a href="#" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Plataforma</h3>
+
+          <a href="../home/index.html">Início</a>
+          <a href="../home/index.html#sobre">Sobre nós</a>
+          <a href="../home/index.html#planos">Planos</a>
+          <a href="../login/login.html">Login</a>
+          <a href="../cadastro/cadastro.html">Cadastro</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Conteúdos</h3>
+
+          <a href="../indicadores/indicadores.html">Indicadores</a>
+          <a href="../página finanças/finanças.html">Finanças públicas</a>
+          <a href="../Brasil/index.html">Brasil no Mundo</a>
+          <a href="../graficos/graficos.html">Gráficos</a>
+          <a href="../tradutor-economico/tradutor.html">Tradutor Econômico</a>
+          <a href="../página notícias/index.html">Notícias Econômicas</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Contato</h3>
+
+          <a href="#">Suporte</a>
+        </div>
+
+        <div class="footer-coluna">
+          <h3>Institucional</h3>
+
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Termos de Uso</a>
+        </div>
+      </div>
+
+      <div class="footer-inferior">
+        <div class="footer-linha"></div>
+
+        <p>&copy; 2026 ECONEX — Todos os direitos reservados</p>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/gh/thaynabds/accessability-widget@2.3.3/src/accessability-widget.js"></script>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../components/auth.js"></script>
+  </body>
+</html>
