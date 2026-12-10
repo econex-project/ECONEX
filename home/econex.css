@@ -577,6 +577,8 @@ main {
 .plano-preco {
   font-size: 36px;
   font-weight: 500;
+  white-space: nowrap;
+  display: inline-block;
 }
 
 .plano-descricao {
