@@ -17,8 +17,8 @@
   --margem: max(48px, calc((100% - 1280px) / 2));
 
   /* tamanhos de letra */
-  --fonte-texto: 18px;
-  --fonte-pequena: 16px;
+  --fonte-texto: 20px;
+  --fonte-pequena: 20px;
   --fonte-titulo-secao: 40px;
   --fonte-titulo-Principal: 44px;
 }

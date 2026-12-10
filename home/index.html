@@ -23,20 +23,39 @@
     <div class="container">
       <header class="cabecalho">
         <a href="#inicio" class="logo-link">
-          <img src="assets/img/logo-econex.svg" alt="Econex" class="logo" />
+          <img
+            src="../../assets/images/logo-econex.svg"
+            alt="Econex"
+            class="logo"
+          />
         </a>
 
         <nav class="menu-principal">
           <ul>
-            <li><a href="#inicio">Início</a></li>
-            <li><a href="#sobre">Sobre nós</a></li>
-            <li><a href="#planos">Planos</a></li>
+            <li><a href="../home/index.html">Início</a></li>
+            <li><a href="../home/index.html#sobre">Sobre nós</a></li>
+            <li><a href="../home/index.html#planos">Planos</a></li>
           </ul>
         </nav>
 
-        <div class="acoes">
-          <a href="#" class="acessar">Acessar</a>
-          <a href="#" class="botao-cadastrar">Cadastrar</a>
+        <!-- Ações para visitantes -->
+        <div class="acoes" id="acoes-visitante">
+          <a href="../login/login.html" class="acessar">Acessar</a>
+          <a href="../cadastro/cadastro.html" class="botao-cadastrar">
+            Cadastrar
+          </a>
+        </div>
+
+        <!-- Ação para usuários logados -->
+        <div class="acoes" id="acoes-usuario" style="display: none">
+          <button
+            type="button"
+            class="perfil-usuario"
+            id="botao-sair"
+            title="Sair da conta"
+          >
+            <i data-lucide="user-round"></i>
+          </button>
         </div>
       </header>
 
@@ -116,48 +135,62 @@
               <h3>Indicadores</h3>
               <p>Conheça nossos indicadores</p>
               <img src="assets/Icons/indicadores 1.svg" alt="indicadores" />
-              <a href="#" class="botao-explorar">Aprender mais</a>
+              <a href="../indicadores/indicadores.html" class="botao-explorar">
+                Conheça nossos indicadores
+              </a>
             </div>
 
             <div class="card card-salmao">
               <h3>Finanças Públicas</h3>
-              <p>Como os juros afetam sua vida?</p>
+              <p>Conheça como o governo arrecada e gasta</p>
               <img src="assets/Icons/financas_publicas 1.svg" alt="finanças" />
-              <a href="#" class="botao-explorar">Aprender mais</a>
+              <a href="../página finanças/finanças.html" class="botao-explorar"
+                >Aprender mais</a
+              >
             </div>
 
             <div class="card card-azul">
               <h3>Brasil no Mundo</h3>
-              <p>Como medir a economia no país?</p>
+              <p>Conheça nosso papel na economia global</p>
               <img
                 src="assets/Icons/brasil_no_mundo 1.svg"
                 alt="brasil-no-mundo"
               />
-              <a href="#" class="botao-explorar">Aprender mais</a>
+              <a href="../Brasil/index.html" class="botao-explorar"
+                >Aprender mais</a
+              >
             </div>
 
             <div class="card card-salmao">
               <h3>Gráficos</h3>
-              <p>Por que os preços aumentam?</p>
+              <p>Entenda como os preços aumentam</p>
               <img src="assets/Icons/graficos 1.svg" alt="graficos" />
-              <a href="#" class="botao-explorar">Aprender mais</a>
+              <a href="../graficos/graficos.html" class="botao-explorar"
+                >Aprender mais</a
+              >
             </div>
 
             <div class="card card-azul">
               <h3>Tradutor Econômico</h3>
-              <p>Como medir a economia no país?</p>
+              <p>Simplifique os termos da economia</p>
               <img src="assets/Icons/tradutor_economico 1.svg" alt="tradutor" />
-              <a href="#" class="botao-explorar">Aprender mais</a>
+              <a
+                href="../tradutor-economico/tradutor.html"
+                class="botao-explorar"
+                >Aprender mais</a
+              >
             </div>
 
             <div class="card card-turquesa">
               <h3>Notícias Econômicas</h3>
-              <p>Como os juros afetam sua vida?</p>
+              <p>Acompanhe o que acontece na economia</p>
               <img
                 src="assets/Icons/noticias_economicas 1.svg"
                 alt="noticias"
               />
-              <a href="#" class="botao-explorar">Aprender mais</a>
+              <a href="../página notícias/index.html" class="botao-explorar"
+                >Aprender mais</a
+              >
             </div>
           </div>
         </section>
@@ -351,7 +384,10 @@
                     <h3>Explorar</h3>
                     <p class="plano-preco">R$ 24,90</p>
                   </div>
-                  <img src="assets/Icons/grafico-quadrado.svg" alt="grafico-quadrado" />
+                  <img
+                    src="assets/Icons/grafico-quadrado.svg"
+                    alt="grafico-quadrado"
+                  />
                 </div>
                 <p class="plano-descricao">
                   Vá além do básico e descubra o que movimenta a economia.
@@ -394,12 +430,14 @@
       </main>
     </div>
 
-    <footer class="footer" id="suporte">
+    <footer class="footer">
       <div class="footer-linha-cima"></div>
       <div class="footer-container">
         <div class="footer-marca">
           <div class="footer-logo">
-            <img src="assets/img/logo-econex.svg" alt="ECONEX" />
+            <a href="../home/index.html">
+              <img src="../../assets/images/logo-econex.svg" alt="ECONEX" />
+            </a>
           </div>
 
           <div class="footer-redes-sociais">
@@ -407,7 +445,7 @@
 
             <div class="footer-icones">
               <a href="#" aria-label="Instagram">
-                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                <i class="fa-brands fa-instagram"></i>
               </a>
 
               <a href="#" aria-label="Facebook">
@@ -424,22 +462,22 @@
         <div class="footer-coluna">
           <h3>Plataforma</h3>
 
-          <a href="#">Início</a>
-          <a href="#">Sobre nós</a>
-          <a href="#">Planos</a>
-          <a href="../../login/login.html">Login</a>
-          <a href="../../cadastro/cadastro.html">Cadastro</a>
+          <a href="../home/index.html">Início</a>
+          <a href="../home/index.html#sobre">Sobre nós</a>
+          <a href="../home/index.html#planos">Planos</a>
+          <a href="../login/login.html">Login</a>
+          <a href="../cadastro/cadastro.html">Cadastro</a>
         </div>
 
         <div class="footer-coluna">
           <h3>Conteúdos</h3>
 
-          <a href="#">Indicadores</a>
-          <a href="#">Finanças públicas</a>
-          <a href="#">Brasil no Mundo</a>
-          <a href="#">Gráficos</a>
-          <a href="#">Tradutor Econômico</a>
-          <a href="#">Notícias Econômicas</a>
+          <a href="../indicadores/indicadores.html">Indicadores</a>
+          <a href="../página finanças/finanças.html">Finanças públicas</a>
+          <a href="../Brasil/index.html">Brasil no Mundo</a>
+          <a href="../graficos/graficos.html">Gráficos</a>
+          <a href="../tradutor-economico/tradutor.html">Tradutor Econômico</a>
+          <a href="../página notícias/index.html">Notícias Econômicas</a>
         </div>
 
         <div class="footer-coluna">
@@ -462,9 +500,16 @@
         <p>&copy; 2026 ECONEX — Todos os direitos reservados</p>
       </div>
     </footer>
+    <script src="https://cdn.jsdelivr.net/gh/thaynabds/accessability-widget@2.3.3/src/accessability-widget.js"></script>
+
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+    <!-- Biblioteca de ícones -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Autenticação -->
+    <script src="../components/auth.js"></script>
 
     <script src="econex.js"></script>
   </body>
 </html>
-
-

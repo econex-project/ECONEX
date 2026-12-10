@@ -210,8 +210,6 @@ body {
   margin-top: 118px;
 }
 
-
-
 /* ================================================= */
 /* Seção: Grade 2x2 dos Conceitos - 150px nas bordas */
 /* ================================================= */
@@ -441,4 +439,73 @@ body {
   color: var(--azul-escuro);
   font-size: 13px;
   font-weight: 500;
+}
+
+/* ECONEX - Ajustes ampliados de tipografia da página Finanças Públicas
+   Cole este bloco AO FINAL do arquivo CSS original.
+   Somente tamanhos de texto; não altera layout, cores ou responsividade. */
+
+/* Texto padrão */
+body {
+  font-size: 19px;
+}
+
+/* Cabeçalho */
+.menu-principal ul {
+  font-size: 27px;
+}
+.acessar,
+.botao-cadastrar {
+  font-size: 20px;
+}
+
+/* Apresentação principal */
+.titulo-secao {
+  font-size: 46px;
+}
+.texto-principal {
+  font-size: 21px;
+}
+
+/* Ciclo das contas públicas */
+.titulo-pilula {
+  font-size: 24px;
+}
+.cabecalho-passo {
+  font-size: 20px;
+}
+.numero {
+  font-size: 16px;
+}
+.conteudo-passo p {
+  font-size: 17px;
+}
+
+/* Cards de conceitos */
+.card-textos h3 {
+  font-size: 26px;
+}
+.card-textos p {
+  font-size: 17px;
+}
+.card-destaque h4 {
+  font-size: 18px;
+}
+.card-destaque p {
+  font-size: 17px;
+}
+
+/* Rodapé */
+.footer-coluna h3,
+.footer-redes-sociais h3 {
+  font-size: 21px;
+}
+.footer-coluna a {
+  font-size: 19px;
+}
+.footer-icones a {
+  font-size: 28px;
+}
+.footer-inferior p {
+  font-size: 17px;
 }
